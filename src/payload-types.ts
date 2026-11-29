@@ -1287,7 +1287,7 @@ export interface MapBlock {
   /**
    * Google Maps embed URL, e.g. https://maps.google.com/maps?q=Leeds&z=11&output=embed
    */
-  embedUrl: string;
+  embedUrl?: string | null;
   /**
    * Accessible title for the map.
    */
@@ -2466,6 +2466,9 @@ export interface Footer {
    * Shown after "© {year}".
    */
   copyright?: string | null;
+  /**
+   * Linked to the credit URL.
+   */
   creditText?: string | null;
   creditLabel?: string | null;
   creditUrl?: string | null;

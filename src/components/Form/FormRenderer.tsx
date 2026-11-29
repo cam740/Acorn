@@ -101,7 +101,8 @@ export function FormRenderer({ form, layout = 'stack', tone = 'light', className
             name: 'name' in f ? f.name : undefined,
             required: 'required' in f ? Boolean(f.required) : false,
             className: 'form-input',
-            placeholder: 'placeholder' in f && f.placeholder ? String(f.placeholder) : undefined,
+            // the one-line form shows its labels inside the boxes too
+            placeholder: inline && 'label' in f && f.label ? f.label : undefined,
           }
           switch (f.blockType) {
             case 'message':

@@ -905,7 +905,9 @@ def parse_footer(soup: BeautifulSoup) -> dict:
         if 'ownyourspace' in a.get('href', '') or 'Own Your Space' in txt(a):
             ca = a
     if ca:
-        credit = {'creditText': 'Website created by', 'creditLabel': txt(ca), 'creditUrl': ca.get('href')}
+        # <a href="…">Website created by</a> Own Your Space
+        after = ''.join(str(x) for x in ca.next_siblings if isinstance(x, NavigableString)).strip()
+        credit = {'creditText': txt(ca), 'creditLabel': after or 'Own Your Space', 'creditUrl': ca.get('href')}
     del bottom
     return {
         'logo': media(logo, alt='Acorn Environment Services Ltd'),
@@ -955,6 +957,22 @@ def main():
             media_items[mid] = json.loads(t) if t else {}
         m = media_items[mid]
         return {'$media': m['source_url'], 'alt': m.get('alt_text') or ''} if m.get('source_url') else None
+
+    # Card images from the blog listing: a fallback for featured images the REST API hides (401)
+    listing_images: dict[str, dict] = {}
+    for n in range(1, 6):
+        html = fetch(f'{SITE}{BLOG_PATH}/' + (f'page/{n}/' if n > 1 else ''))
+        if not html:
+            break
+        found = 0
+        for art in BeautifulSoup(html, 'lxml').select('article'):
+            a = art.find('a', href=True)
+            img = art.find('img')
+            if a and img:
+                listing_images[path_of(a['href'])] = media(img)
+                found += 1
+        if not found:
+            break
 
     out_pages, out_posts, redirects = [], [], []
     by_id = {p['id']: p for p in pages}
@@ -1026,7 +1044,7 @@ def main():
             'title': BeautifulSoup(p['title']['rendered'], 'lxml').get_text(),
             'publishedAt': p['date'] + '.000Z' if len(p['date']) == 19 else p['date'],
             'excerpt': excerpt[:300] if excerpt else '',
-            'featuredImage': featured(p.get('featured_media')) or meta_of(p)['image'],
+            'featuredImage': featured(p.get('featured_media')) or listing_images.get(path) or meta_of(p)['image'],
             'categories': [{'slug': cat_by_id[c]['slug'], 'title': cat_by_id[c]['name']} for c in p['categories'] if c in cat_by_id],
             'readingTime': hero.get('readingTime'),
             'layout': layout,
@@ -1053,7 +1071,7 @@ def main():
         ['/blog', BLOG_PATH],
         ['/author/admin', BLOG_PATH],
         ['/feed', '/'],
-    ]
+    ] + [[f'{BLOG_PATH}/page/{n}', f'{BLOG_PATH}?page={n}'] for n in range(2, 6)]
     # Old internal links still used in the content: mirror what the live site's
     # Redirection plugin does with them.
     known = page_paths | post_paths

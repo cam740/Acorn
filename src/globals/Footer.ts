@@ -88,7 +88,7 @@ export const Footer: GlobalConfig = {
       type: 'row',
       fields: [
         { name: 'copyright', type: 'text', admin: { description: 'Shown after "© {year}".' } },
-        { name: 'creditText', type: 'text', defaultValue: 'Website created by' },
+        { name: 'creditText', type: 'text', defaultValue: 'Website created by', admin: { description: 'Linked to the credit URL.' } },
         { name: 'creditLabel', type: 'text', defaultValue: 'Own Your Space' },
         { name: 'creditUrl', type: 'text' },
       ],

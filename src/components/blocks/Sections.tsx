@@ -530,7 +530,7 @@ export function MapBlock({ block }: { block: BlockOf<'map'> }) {
   return (
     <div className="section map-embed">
       {block.heading ? <h2 className="text-center">{block.heading}</h2> : null}
-      <iframe src={block.embedUrl} title={block.title || block.heading || 'Map'} loading="lazy" allowFullScreen referrerPolicy="no-referrer-when-downgrade" />
+      {block.embedUrl ? <iframe src={block.embedUrl} title={block.title || block.heading || 'Map'} loading="lazy" allowFullScreen referrerPolicy="no-referrer-when-downgrade" /> : null}
     </div>
   )
 }

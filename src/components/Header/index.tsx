@@ -42,7 +42,7 @@ export async function Header() {
       <div className="relative flex items-center justify-between xl:py-4 2xl:px-12">
         <Link href="/" aria-label="Return to the homepage" className="ml-4 py-3 lg:ml-[13px] xl:py-0">
           {header.logo ? (
-            <Media resource={header.logo} priority className="h-auto w-[150px] xl:w-[250px]" sizes="250px" />
+            <Media resource={header.logo} priority className="h-auto w-[150px] xl:w-[190px]" sizes="190px" />
           ) : (
             <span className="text-2xl font-bold text-primary">{settings.siteName}</span>
           )}

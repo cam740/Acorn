@@ -476,7 +476,6 @@ export const MapBlock: Block = {
     {
       name: 'embedUrl',
       type: 'text',
-      required: true,
       admin: { description: 'Google Maps embed URL, e.g. https://maps.google.com/maps?q=Leeds&z=11&output=embed' },
     },
     { name: 'title', type: 'text', admin: { description: 'Accessible title for the map.' } },

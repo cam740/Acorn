@@ -77,16 +77,16 @@ export async function Footer() {
           <p className="mb-0">
             © {year} {footer.copyright}
           </p>
-          {footer.creditLabel ? (
+          {footer.creditText || footer.creditLabel ? (
             <p className="mb-0">
-              <span className="text-secondary">{footer.creditText} </span>
               {footer.creditUrl ? (
-                <a href={footer.creditUrl} target="_blank" rel="noopener noreferrer" className="hover:opacity-75">
-                  {footer.creditLabel}
+                <a href={footer.creditUrl} target="_blank" rel="noopener noreferrer" className="text-secondary hover:opacity-75">
+                  {footer.creditText}
                 </a>
               ) : (
-                footer.creditLabel
-              )}
+                <span className="text-secondary">{footer.creditText}</span>
+              )}{' '}
+              {footer.creditLabel}
             </p>
           ) : null}
         </div>

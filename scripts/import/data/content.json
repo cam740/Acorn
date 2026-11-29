@@ -18436,7 +18436,8 @@
      },
      "form": {
       "$form": "gf3"
-     }
+     },
+     "anchor": "book-a-visit"
     },
     {
      "blockType": "faq",
@@ -22419,7 +22420,8 @@
      },
      "form": {
       "$form": "gf3"
-     }
+     },
+     "anchor": "book-a-visit"
     },
     {
      "blockType": "faq",
@@ -38241,8 +38243,8 @@
    "publishedAt": "2023-10-09T18:27:11.000Z",
    "excerpt": "Are houseflies hazardous to my health?",
    "featuredImage": {
-    "$media": "http://www.acornenvironment.com/wp-content/uploads/2022/09/bedbugs.jpg",
-    "alt": ""
+    "$media": "https://www.acornenvironment.com/wp-content/uploads/2022/09/bedbugs.jpg",
+    "alt": "bedbugs"
    },
    "categories": [
     {
@@ -38629,8 +38631,8 @@
    "publishedAt": "2023-05-31T10:12:30.000Z",
    "excerpt": "Are houseflies hazardous to my health?",
    "featuredImage": {
-    "$media": "http://www.acornenvironment.com/wp-content/uploads/2022/09/gardenclearance.jpg",
-    "alt": ""
+    "$media": "https://www.acornenvironment.com/wp-content/uploads/2022/09/gardenclearance.jpg",
+    "alt": "gardenclearance"
    },
    "categories": [
     {
@@ -38792,8 +38794,8 @@
    "publishedAt": "2023-05-02T10:56:47.000Z",
    "excerpt": "Are houseflies hazardous to my health?",
    "featuredImage": {
-    "$media": "http://www.acornenvironment.com/wp-content/uploads/2023/10/clearance-1024x384-1.jpg",
-    "alt": ""
+    "$media": "https://www.acornenvironment.com/wp-content/uploads/2023/10/clearance-1024x384-1.jpg",
+    "alt": "clearance-1024x384"
    },
    "categories": [
     {
@@ -40450,7 +40452,7 @@
   ],
   "copyright": "Acorn Environment Services Ltd",
   "creditText": "Website created by",
-  "creditLabel": "Website created by",
+  "creditLabel": "Own Your Space",
   "creditUrl": "https://www.ownyourspace.co.uk/"
  },
  "settings": {
@@ -41459,6 +41461,22 @@
   [
    "/feed",
    "/"
+  ],
+  [
+   "/help-and-advice/page/2",
+   "/help-and-advice?page=2"
+  ],
+  [
+   "/help-and-advice/page/3",
+   "/help-and-advice?page=3"
+  ],
+  [
+   "/help-and-advice/page/4",
+   "/help-and-advice?page=4"
+  ],
+  [
+   "/help-and-advice/page/5",
+   "/help-and-advice?page=5"
   ],
   [
    "/bird-deterrents-solutions",
