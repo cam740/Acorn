@@ -67,7 +67,9 @@ export default async function Page({ params, searchParams }: Args) {
     const crumbs = (page.breadcrumbs || [])
       .filter((b) => b.url && b.label)
       .map((b) => ({ label: b.label!, url: b.url! }))
-    const pageNo = Math.max(1, Number((await searchParams).page) || 1)
+    // Only the blog index paginates; reading searchParams elsewhere would make every page dynamic
+    const paginated = (page.layout || []).some((b) => b.blockType === 'postGrid')
+    const pageNo = paginated ? Math.max(1, Number((await searchParams).page) || 1) : 1
     return <RenderBlocks blocks={page.layout} crumbs={crumbs} page={pageNo} />
   }
 

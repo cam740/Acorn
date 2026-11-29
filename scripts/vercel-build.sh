@@ -18,10 +18,5 @@ if [ "${SEED_ON_BUILD:-}" = "1" ]; then
   DATABASE_URI="$DB_URL" npx payload run scripts/import/seed.ts
 fi
 
-if [ "${REPAIR_MEDIA:-}" = "1" ]; then
-  echo "→ Re-uploading any media files missing from Vercel Blob (REPAIR_MEDIA=1)"
-  DATABASE_URI="$DB_URL" npx payload run scripts/import/repair-media.ts
-fi
-
 echo "→ Building Next.js"
 npx next build

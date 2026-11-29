@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 
 import { cn } from '@/lib/utils'
 
@@ -12,8 +12,13 @@ type Item = { label: string; url: string | null; children: { label: string; url:
 export function MobileMenu({ nav }: { nav: Item[] }) {
   const [open, setOpen] = useState(false)
   const [expanded, setExpanded] = useState<number | null>(null)
+  // Close the menu after navigating
   const pathname = usePathname()
-  useEffect(() => setOpen(false), [pathname])
+  const [lastPath, setLastPath] = useState(pathname)
+  if (pathname !== lastPath) {
+    setLastPath(pathname)
+    setOpen(false)
+  }
 
   return (
     <div className="xl:hidden">
