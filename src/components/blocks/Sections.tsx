@@ -21,7 +21,7 @@ function Features({ features }: { features: BlockOf<'textImage'>['features'] }) 
           <div className="w-8 shrink-0 lg:w-12">{f.icon ? <Media resource={f.icon} className="h-auto w-full" /> : null}</div>
           <div className="pl-6">
             <h3 className="text-2xl !font-bold !text-secondary lg:text-3xl">{f.title}</h3>
-            {hasContent(f.content) ? <RichText data={f.content} className="text-lg leading-[1.3] text-gray-500" /> : null}
+            {hasContent(f.content) ? <RichText data={f.content} className="ticks text-lg leading-[1.3] text-gray-500" /> : null}
           </div>
         </div>
       ))}
@@ -248,7 +248,7 @@ export function Columns({ block }: { block: BlockOf<'columns'> }) {
                   <CurveShape />
                 </div>
                 <div className="flex flex-1 flex-col items-center p-10 text-lg font-normal text-tertiary">
-                  {hasContent(it.content) ? <RichText data={it.content} className="mb-6" /> : null}
+                  {hasContent(it.content) ? <RichText data={it.content} className="mb-6 [&_li]:text-secondary [&_ul]:mb-6" /> : null}
                   {it.link && resolveHref(it.link) ? <CMSLink link={it.link} className="mt-auto" /> : null}
                 </div>
               </div>

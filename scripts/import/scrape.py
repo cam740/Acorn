@@ -399,7 +399,8 @@ def parse_columns(sec: Tag):
             box = card.parent
             colour = 'primary' if 'bg-primary' in card['class'] else 'tertiary' if 'bg-tertiary' in card['class'] else 'light'
             body = card.find_next_sibling('div')
-            a = body.find('a') if body else None
+            # the card's button is an <a> wrapping a <button>; other links are inline in the text
+            a = next((x for x in body.find_all('a') if x.find('button')), None) if body else None
             label = txt(a.find('button')) if a and a.find('button') else txt(a)
             if a:
                 a.extract()

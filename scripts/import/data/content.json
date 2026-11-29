@@ -15035,13 +15035,8 @@
       {
        "title": "Installation and reporting",
        "colour": "primary",
-       "content_html": "<p>Our technicians then carry out the pest-proofing work with minimal disruption to your site. Once complete, you’ll receive digital records through  for clear documentation of your pest management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "https://www.servicetrackersystems.com/",
-        "label": "ServiceTracker",
-        "newTab": false
-       }
+       "content_html": "<p>Our technicians then carry out the pest-proofing work with minimal disruption to your site. Once complete, you’ll receive digital records through <a href=\"https://www.servicetrackersystems.com/\">ServiceTracker</a> for clear documentation of your pest management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -15323,13 +15318,8 @@
       {
        "title": "Installation and reporting",
        "colour": "primary",
-       "content_html": "<p>We offer scheduled checks for damage, loose fixings, or areas needing repair. All findings are recorded through  for records of work completed.</p>",
-       "link": {
-        "type": "custom",
-        "url": "https://www.servicetrackersystems.com/",
-        "label": "ServiceTracker",
-        "newTab": false
-       }
+       "content_html": "<p>We offer scheduled checks for damage, loose fixings, or areas needing repair. All findings are recorded through <a href=\"https://www.servicetrackersystems.com/\">ServiceTracker</a> for records of work completed.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -15910,13 +15900,8 @@
       {
        "title": "Installation and reporting",
        "colour": "primary",
-       "content_html": "<p>If needed, we can provide scheduled checks to look for loose fixings, debris build-up, weather damage, or areas where birds have moved. Findings are recorded through , giving you a clear record of the condition of any work completed.</p>",
-       "link": {
-        "type": "custom",
-        "url": "https://www.servicetrackersystems.com/",
-        "label": "ServiceTracker",
-        "newTab": true
-       }
+       "content_html": "<p>If needed, we can provide scheduled checks to look for loose fixings, debris build-up, weather damage, or areas where birds have moved. Findings are recorded through <a href=\"https://www.servicetrackersystems.com/\" target=\"_blank\">ServiceTracker</a>, giving you a clear record of the condition of any work completed.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -17659,13 +17644,8 @@
       {
        "title": "Step 1: Site survey and risk assessment",
        "colour": "primary",
-       "content_html": "<p>Every commercial pest control programme begins with a thorough survey carried out by one of our qualified technicians. We will assess your premises for existing pest activity, identify entry points and harbourage areas, evaluate conditions that may be attracting pests, and review your existing  records if available. This survey forms the basis of a fully tailored treatment and monitoring plan.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/pest-services",
-        "label": "pest control",
-        "newTab": false
-       }
+       "content_html": "<p>Every commercial pest control programme begins with a thorough survey carried out by one of our qualified technicians. We will assess your premises for existing pest activity, identify entry points and harbourage areas, evaluate conditions that may be attracting pests, and review your existing <a href=\"/pest-services\">pest control</a> records if available. This survey forms the basis of a fully tailored treatment and monitoring plan.</p>",
+       "link": null
       },
       {
        "title": "Step 2: Tailored treatment programme",
@@ -17676,13 +17656,8 @@
       {
        "title": "Step 3: Ongoing monitoring and contract support",
        "colour": "primary",
-       "content_html": "<p>Many commercial properties benefit from ongoing  and management rather than reactive treatment alone. We offer contract programmes providing scheduled monitoring visits, priority response for pest activity identified between visits, and a named account contact who understands your site and its specific requirements.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/pest-proofing",
-        "label": "pest proofing",
-        "newTab": false
-       }
+       "content_html": "<p>Many commercial properties benefit from ongoing <a href=\"/pest-proofing\">pest proofing</a> and management rather than reactive treatment alone. We offer contract programmes providing scheduled monitoring visits, priority response for pest activity identified between visits, and a named account contact who understands your site and its specific requirements.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -18672,13 +18647,8 @@
       {
        "title": "Step 3: Proofing and follow-up",
        "colour": "primary",
-       "content_html": "<p>We provide aftercare guidance and follow-up support where needed. For commercial clients, every visit is recorded through .</p>",
-       "link": {
-        "type": "custom",
-        "url": "https://www.servicetrackersystems.com/",
-        "label": "ServiceTracker",
-        "newTab": true
-       }
+       "content_html": "<p>We provide aftercare guidance and follow-up support where needed. For commercial clients, every visit is recorded through <a href=\"https://www.servicetrackersystems.com/\" target=\"_blank\">ServiceTracker</a>.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -20807,35 +20777,20 @@
       {
        "title": "Step 1: Site survey and risk assessment",
        "colour": "primary",
-       "content_html": "<p>Every mouse control visit begins with a full site inspection from our  team. We assess activity levels, identify droppings, gnaw marks, and nesting material, and review possible food and shelter sources that may be attracting mice to your property. We also check for entry points and structural gaps, so nothing is missed before treatment begins.</p>",
-       "link": {
-        "type": "custom",
-        "url": "https://www.npta.org.uk/npta-membership/",
-        "label": "NPTA-accredited",
-        "newTab": true
-       }
+       "content_html": "<p>Every mouse control visit begins with a full site inspection from our <a href=\"https://www.npta.org.uk/npta-membership/\" target=\"_blank\">NPTA-accredited</a> team. We assess activity levels, identify droppings, gnaw marks, and nesting material, and review possible food and shelter sources that may be attracting mice to your property. We also check for entry points and structural gaps, so nothing is missed before treatment begins.</p>",
+       "link": null
       },
       {
        "title": "Step 2: Targeted treatment programme",
        "colour": "tertiary",
-       "content_html": "<p>Based on what we find, we apply the best treatment and control measures for your site or home and the level of mouse activity found. You’ll also get advice on cleaning, storage, and waste management to help remove whatever’s drawing mice in, along with  recommendations to stop them getting back in.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/pest-proofing/rodent-proofing",
-        "label": "rodent-proofing",
-        "newTab": false
-       }
+       "content_html": "<p>Based on what we find, we apply the best treatment and control measures for your site or home and the level of mouse activity found. You’ll also get advice on cleaning, storage, and waste management to help remove whatever’s drawing mice in, along with <a href=\"/pest-proofing/rodent-proofing\">rodent-proofing</a> recommendations to stop them getting back in.</p>",
+       "link": null
       },
       {
        "title": "Step 3: Ongoing monitoring and contract support",
        "colour": "primary",
-       "content_html": "<p>Mice control doesn’t always end after one visit, so you can get follow-up guidance where needed to make sure the problem stays solved. For commercial clients, we also offer digital reporting through , so you get a clear record of visits, findings, and recommendations for your compliance needs.</p>",
-       "link": {
-        "type": "custom",
-        "url": "https://www.servicetrackersystems.com/",
-        "label": "ServiceTracker",
-        "newTab": true
-       }
+       "content_html": "<p>Mice control doesn’t always end after one visit, so you can get follow-up guidance where needed to make sure the problem stays solved. For commercial clients, we also offer digital reporting through <a href=\"https://www.servicetrackersystems.com/\" target=\"_blank\">ServiceTracker</a>, so you get a clear record of visits, findings, and recommendations for your compliance needs.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -21715,35 +21670,20 @@
       {
        "title": "Step 1: Site survey and risk assessment",
        "colour": "primary",
-       "content_html": "<p>Every rat control visit begins with a full site inspection carried out by one of our  technicians. We assess activity levels, identify droppings, burrows and harbourage, and review possible food and water sources that may be attracting rats to your property. We also check for entry points and structural gaps, so nothing is missed before treatment begins.</p>",
-       "link": {
-        "type": "custom",
-        "url": "https://www.npta.org.uk/npta-accredited-members-list/",
-        "label": "NPTA-accredited",
-        "newTab": true
-       }
+       "content_html": "<p>Every rat control visit begins with a full site inspection carried out by one of our <a href=\"https://www.npta.org.uk/npta-accredited-members-list/\" target=\"_blank\">NPTA-accredited</a> technicians. We assess activity levels, identify droppings, burrows and harbourage, and review possible food and water sources that may be attracting rats to your property. We also check for entry points and structural gaps, so nothing is missed before treatment begins.</p>",
+       "link": null
       },
       {
        "title": "Step 2: Targeted treatment programme",
        "colour": "tertiary",
-       "content_html": "<p>Based on what we find, we then apply the best treatment and control measures for your site or home and the level of rat activity found. You’ll also get advice on hygiene, storage and waste management to help remove whatever’s drawing rats in, along with  recommendations to stop them from getting back in.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/pest-proofing/rodent-proofing",
-        "label": "rodent-proofing",
-        "newTab": false
-       }
+       "content_html": "<p>Based on what we find, we then apply the best treatment and control measures for your site or home and the level of rat activity found. You’ll also get advice on hygiene, storage and waste management to help remove whatever’s drawing rats in, along with <a href=\"/pest-proofing/rodent-proofing\">rodent-proofing</a> recommendations to stop them from getting back in.</p>",
+       "link": null
       },
       {
        "title": "Step 3: Ongoing monitoring and contract support",
        "colour": "primary",
-       "content_html": "<p>Rat control doesn’t always end after one visit, so you can get follow-up guidance where needed to make sure the problem stays solved. For commercial clients, we also offer digital reporting through , so you get a clear record of visits, findings, and recommendations for your compliance needs.</p>",
-       "link": {
-        "type": "custom",
-        "url": "https://www.servicetrackersystems.com/",
-        "label": "ServiceTracker",
-        "newTab": true
-       }
+       "content_html": "<p>Rat control doesn’t always end after one visit, so you can get follow-up guidance where needed to make sure the problem stays solved. For commercial clients, we also offer digital reporting through <a href=\"https://www.servicetrackersystems.com/\" target=\"_blank\">ServiceTracker</a>, so you get a clear record of visits, findings, and recommendations for your compliance needs.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -22294,13 +22234,8 @@
       {
        "title": "Step 2: Targeted treatment & proofing",
        "colour": "tertiary",
-       "content_html": "<p>We treat active infestations with the method best suited to the pest and the area, and show you where rodent proofing will stop pests coming back. Where we use rodenticides, we follow the  and keep bait in secured boxes out of reach of staff and stock.</p>",
-       "link": {
-        "type": "custom",
-        "url": "https://www.hse.gov.uk/biocides/using/rodenticides.htm",
-        "label": "UK Rodenticide Stewardship Regime",
-        "newTab": true
-       }
+       "content_html": "<p>We treat active infestations with the method best suited to the pest and the area, and show you where rodent proofing will stop pests coming back. Where we use rodenticides, we follow the <a href=\"https://www.hse.gov.uk/biocides/using/rodenticides.htm\" target=\"_blank\">UK Rodenticide Stewardship Regime</a> and keep bait in secured boxes out of reach of staff and stock.</p>",
+       "link": null
       },
       {
        "title": "Step 3: Follow-up visits & reporting",
@@ -24488,13 +24423,8 @@
       {
        "title": "Compliance that you can evidence",
        "colour": "primary",
-       "content_html": "<p>As members of the Legionella Control Association (LCA), working within an  quality management system, we provide independent assurance that our processes, reporting, and delivery meet recognised industry and compliance standards.</p>",
-       "link": {
-        "type": "custom",
-        "url": "https://amtivo.com/uk/standards/considering-iso-9001/?utm_source=adwords&utm_medium=cpc&utm_campaign=rd-iso-9001-consideration&utm_content=767436325404&utm_term=iso%209001%20standard&hsa_ver=3&hsa_acc=6188181041&hsa_mt=e&hsa_src=g&hsa_cam=22859909972&hsa_grp=186984096161&hsa_tgt=kwd-386287780276&hsa_kw=iso%209001%20standard&hsa_ad=767436325404&hsa_net=adwords&gad_source=1&gad_campaignid=22859909972&gbraid=0AAAAAD-mhuLq5nV6YubxwPY_yMJEX5NOv&gclid=Cj0KCQiA1JLLBhCDARIsAAVfy7hpX1DMwkdfS0UHi0uUsarCDH3ucNHaDYWY3xwprnVDYsS4LpFH5GsaAna4EALw_wcB",
-        "label": "ISO 9001-certified",
-        "newTab": true
-       }
+       "content_html": "<p>As members of the Legionella Control Association (LCA), working within an <a href=\"https://amtivo.com/uk/standards/considering-iso-9001/?utm_source=adwords&amp;utm_medium=cpc&amp;utm_campaign=rd-iso-9001-consideration&amp;utm_content=767436325404&amp;utm_term=iso%209001%20standard&amp;hsa_ver=3&amp;hsa_acc=6188181041&amp;hsa_mt=e&amp;hsa_src=g&amp;hsa_cam=22859909972&amp;hsa_grp=186984096161&amp;hsa_tgt=kwd-386287780276&amp;hsa_kw=iso%209001%20standard&amp;hsa_ad=767436325404&amp;hsa_net=adwords&amp;gad_source=1&amp;gad_campaignid=22859909972&amp;gbraid=0AAAAAD-mhuLq5nV6YubxwPY_yMJEX5NOv&amp;gclid=Cj0KCQiA1JLLBhCDARIsAAVfy7hpX1DMwkdfS0UHi0uUsarCDH3ucNHaDYWY3xwprnVDYsS4LpFH5GsaAna4EALw_wcB\" target=\"_blank\">ISO 9001-certified</a> quality management system, we provide independent assurance that our processes, reporting, and delivery meet recognised industry and compliance standards.</p>",
+       "link": null
       },
       {
        "title": "Trusted across 500+ UK locations",
@@ -25689,24 +25619,14 @@
       {
        "title": "Landlords, universities and student accommodation",
        "colour": "tertiary",
-       "content_html": "<p> are often needed before occupants return to rental properties and student houses in Selly Oak and around Edgbaston that may sit empty over summer. This includes:</p><p>• University buildings<br/>\n• Purpose-built student accommodation<br/>\n• HMOs<br/>\n• Managed apartment blocks<br/>\n• Residential portfolios</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "Legionella risk assessments for landlords",
-        "newTab": false
-       }
+       "content_html": "<p><a href=\"/landlord-legionella-risk-assessments\">Legionella risk assessments for landlords</a> are often needed before occupants return to rental properties and student houses in Selly Oak and around Edgbaston that may sit empty over summer. This includes:</p><p>• University buildings<br/>\n• Purpose-built student accommodation<br/>\n• HMOs<br/>\n• Managed apartment blocks<br/>\n• Residential portfolios</p>",
+       "link": null
       },
       {
        "title": "Healthcare and high-risk premises",
        "colour": "primary",
-       "content_html": "<p>Some sites carry a higher risk because they house vulnerable people or create fine water spray that people breathe in. These include:</p><p>• Care homes<br/>\n• Hospitals and clinics<br/>\n• Hotels<br/>\n• Gyms, spas and swimming pools<br/>\n• Schools and colleges</p><p>We sample in line with HSG 274 and keep records ready for  inspection.</p>",
-       "link": {
-        "type": "custom",
-        "url": "https://www.cqc.org.uk/",
-        "label": "CQC",
-        "newTab": true
-       }
+       "content_html": "<p>Some sites carry a higher risk because they house vulnerable people or create fine water spray that people breathe in. These include:</p><p>• Care homes<br/>\n• Hospitals and clinics<br/>\n• Hotels<br/>\n• Gyms, spas and swimming pools<br/>\n• Schools and colleges</p><p>We sample in line with HSG 274 and keep records ready for <a href=\"https://www.cqc.org.uk/\" target=\"_blank\">CQC</a> inspection.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -26048,24 +25968,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in Blackburn",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in Blackburn",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -26453,24 +26363,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in Bradford",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in Bradford",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -26858,24 +26758,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in Chester",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in Chester",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -27263,24 +27153,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in Crewe",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in Crewe",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -27668,24 +27548,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in Derby",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in Derby",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -28482,24 +28352,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in Fylde",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in Fylde",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -28887,24 +28747,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in Halifax",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in Halifax",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -29292,24 +29142,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in Huddersfield",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in Huddersfield",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -29697,24 +29537,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in Lancaster",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in Lancaster",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -30052,24 +29882,14 @@
       {
        "title": "Landlords, universities and student accommodation",
        "colour": "tertiary",
-       "content_html": "<p>Landlords must assess and control Legionella risk in rental properties, and student buildings in Headingley and Hyde Park often sit empty over summer. This includes:</p><p>• University buildings<br/>\n• Purpose-built student accommodation<br/>\n• HMOs<br/>\n• Managed apartment blocks<br/>\n• Residential portfolios</p><p> are often needed before occupants return to confirm the system is safe.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "Legionella risk assessments for landlords",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords must assess and control Legionella risk in rental properties, and student buildings in Headingley and Hyde Park often sit empty over summer. This includes:</p><p>• University buildings<br/>\n• Purpose-built student accommodation<br/>\n• HMOs<br/>\n• Managed apartment blocks<br/>\n• Residential portfolios</p><p><a href=\"/landlord-legionella-risk-assessments\">Legionella risk assessments for landlords</a> are often needed before occupants return to confirm the system is safe.</p>",
+       "link": null
       },
       {
        "title": "Healthcare and high-risk premises",
        "colour": "primary",
-       "content_html": "<p>Some sites carry a higher risk because they house vulnerable people or create fine water spray that people breathe in. These include:</p><p>• Care homes<br/>\n• Hospitals and clinics<br/>\n• Hotels<br/>\n• Gyms, spas and swimming pools<br/>\n• Schools and colleges</p><p>We sample in line with HSG 274 and keep records ready for  inspection.</p>",
-       "link": {
-        "type": "custom",
-        "url": "https://www.cqc.org.uk/",
-        "label": "CQC",
-        "newTab": true
-       }
+       "content_html": "<p>Some sites carry a higher risk because they house vulnerable people or create fine water spray that people breathe in. These include:</p><p>• Care homes<br/>\n• Hospitals and clinics<br/>\n• Hotels<br/>\n• Gyms, spas and swimming pools<br/>\n• Schools and colleges</p><p>We sample in line with HSG 274 and keep records ready for <a href=\"https://www.cqc.org.uk/\" target=\"_blank\">CQC</a> inspection.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -30385,24 +30205,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in Liverpool",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to manage the risk of Legionella in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Depending on the findings of the  and the complexity of the water system, Legionella testing may be required to support compliance.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to manage the risk of Legionella in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Depending on the findings of the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system, Legionella testing may be required to support compliance.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in Liverpool",
        "colour": "primary",
-       "content_html": "<p>Certain environments present increased risk due to vulnerable occupants or high water usage, including:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Certain environments present increased risk due to vulnerable occupants or high water usage, including:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -30756,24 +30566,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in London",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in London",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -31187,24 +30987,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in Manchester",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in Manchester",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -31592,24 +31382,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in North Wales",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in North Wales",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -31947,24 +31727,14 @@
       {
        "title": "Landlords, universities and student accommodation",
        "colour": "tertiary",
-       "content_html": "<p> are often needed before occupants return to rental properties and student houses in Lenton and Radford that may sit empty over summer. This includes:</p><p>• University buildings<br/>\n• Purpose-built student accommodation<br/>\n• HMOs<br/>\n• Managed apartment blocks<br/>\n• Residential portfolios</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "Legionella risk assessments for landlords",
-        "newTab": false
-       }
+       "content_html": "<p><a href=\"/landlord-legionella-risk-assessments\">Legionella risk assessments for landlords</a> are often needed before occupants return to rental properties and student houses in Lenton and Radford that may sit empty over summer. This includes:</p><p>• University buildings<br/>\n• Purpose-built student accommodation<br/>\n• HMOs<br/>\n• Managed apartment blocks<br/>\n• Residential portfolios</p>",
+       "link": null
       },
       {
        "title": "Healthcare and high-risk premises",
        "colour": "primary",
-       "content_html": "<p>Some sites carry a higher risk because they house vulnerable people or create fine water spray that people breathe in. These include:</p><p>• Care homes<br/>\n• Hospitals and clinics<br/>\n• Hotels<br/>\n• Gyms, spas and swimming pools<br/>\n• Schools and colleges</p><p>We sample in line with HSG 274 and keep records ready for  inspection.</p>",
-       "link": {
-        "type": "custom",
-        "url": "https://www.cqc.org.uk/",
-        "label": "CQC",
-        "newTab": true
-       }
+       "content_html": "<p>Some sites carry a higher risk because they house vulnerable people or create fine water spray that people breathe in. These include:</p><p>• Care homes<br/>\n• Hospitals and clinics<br/>\n• Hotels<br/>\n• Gyms, spas and swimming pools<br/>\n• Schools and colleges</p><p>We sample in line with HSG 274 and keep records ready for <a href=\"https://www.cqc.org.uk/\" target=\"_blank\">CQC</a> inspection.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -32306,24 +32076,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in Oldham",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in Oldham",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -32711,24 +32471,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in Preston",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in Preston",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -33116,24 +32866,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in Sheffield",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in Sheffield",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -33521,24 +33261,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in Shrewsbury",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in Shrewsbury",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -33926,24 +33656,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in Stockport",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in Stockport",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -34331,24 +34051,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in Stoke-on-Trent",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in Stoke-on-Trent",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -34736,24 +34446,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in Telford",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in Telford",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -35141,24 +34841,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in Wakefield",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in Wakefield",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -35546,24 +35236,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in Warrington",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in Warrington",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -35951,24 +35631,14 @@
       {
        "title": "Legionella testing for landlords and letting agents in Wigan",
        "colour": "tertiary",
-       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the  and the complexity of the water system.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/landlord-legionella-risk-assessments",
-        "label": "risk assessment",
-        "newTab": false
-       }
+       "content_html": "<p>Landlords have a legal duty to assess and control Legionella risks in rental properties. This includes:</p><p>Managed apartment buildings<br/>\nStudent accommodation<br/>\nSingle-let houses and flats<br/>\nResidential blocks<br/>\nHMOs</p><p>Legionella testing may be required depending on the <a href=\"/landlord-legionella-risk-assessments\">risk assessment</a> and the complexity of the water system.</p>",
+       "link": null
       },
       {
        "title": "Legionella testing for high-risk premises in Wigan",
        "colour": "primary",
-       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing  management.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "water hygiene",
-        "newTab": false
-       }
+       "content_html": "<p>Some environments carry a higher risk because they house vulnerable people or use more water. These include:</p><ul>\n<li>Care homes<br/>\n</li>\n<li>Hotels<br/>\n</li>\n<li>Leisure centres<br/>\n</li>\n<li>Gyms and swimming pools<br/>\n</li>\n<li>Schools and colleges</li>\n</ul><p><br/>\nIn these settings, Legionella sampling and monitoring are essential parts of ongoing <a href=\"/water-hygiene\">water hygiene</a> management.</p>",
+       "link": null
       }
      ],
      "cta": {
@@ -36763,12 +36433,12 @@
       {
        "title": "Sampling & analysis",
        "colour": "primary",
-       "content_html": "<p>Routine and one-off potable water testing, covering microbiological and chemical analysis, with all samples analysed by  laboratories.</p><a class=\"hover:opacity-100 relative z-20\" href=\"https://www.acornenvironment.com/water-hygiene/water-sampling/\" target=\"\">\n\n</a>",
+       "content_html": "<p>Routine and one-off potable water testing, covering microbiological and chemical analysis, with all samples analysed by <a href=\"https://www.ukas.com/\" target=\"_blank\">UKAS-accredited</a> laboratories.</p>",
        "link": {
         "type": "custom",
-        "url": "https://www.ukas.com/",
-        "label": "UKAS-accredited",
-        "newTab": true
+        "url": "/water-hygiene/water-sampling",
+        "label": "Water sampling",
+        "newTab": false
        }
       },
       {
@@ -37111,13 +36781,8 @@
       {
        "title": "Step 3: Report, recommend, and record",
        "colour": "primary",
-       "content_html": "<p>After servicing, we provide a digital service report with temperature readings, test results, and any recommended corrective works. These are sent directly to you and uploaded to your client portal via  for a clear audit trail.</p>",
-       "link": {
-        "type": "custom",
-        "url": "https://www.servicetrackersystems.com/",
-        "label": "ServiceTracker",
-        "newTab": true
-       }
+       "content_html": "<p>After servicing, we provide a digital service report with temperature readings, test results, and any recommended corrective works. These are sent directly to you and uploaded to your client portal via <a href=\"https://www.servicetrackersystems.com/\" target=\"_blank\">ServiceTracker</a> for a clear audit trail.</p>",
+       "link": null
       }
      ],
      "cta": {
