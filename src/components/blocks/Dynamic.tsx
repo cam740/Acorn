@@ -63,7 +63,7 @@ export async function FormBlock({ block }: { block: BlockOf<'formBlock'> }) {
           <div className="mb-6">
             <RichText
               data={block.content}
-              className={cn('text-center text-xl lg:text-left', dark ? 'on-dark text-white [&_a]:!text-white' : 'tertiary-headers')}
+              className={cn('text-center text-xl lg:text-left', dark ? 'ticks on-dark text-white [&_a]:!text-white [&_ul]:text-left' : 'ticks tertiary-headers')}
             />
           </div>
           {phone}

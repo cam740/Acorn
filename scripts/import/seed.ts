@@ -8,6 +8,7 @@
  *
  * SEED_ONLY=globals,redirects  limits the run to some steps
  * (media, forms, testimonials, pages, posts, globals, redirects).
+ * SEED_PAGES=/,/about-us  limits the pages step to those paths, so other pages keep their admin edits.
  */
 import crypto from 'crypto'
 import fs from 'fs'
@@ -489,14 +490,24 @@ async function main() {
     }
 
   // Pages: parents before children
-  const pages = [...data.pages].sort((a, b) => a.path.split('/').length - b.path.split('/').length)
+  const onlyPaths = process.env.SEED_PAGES?.split(',').map((x) => x.trim())
+  const pages = [...data.pages]
+    .filter((pg: { path: string }) => !onlyPaths || onlyPaths.includes(pg.path))
+    .sort((a, b) => a.path.split('/').length - b.path.split('/').length)
   const pageIds: Record<string, number> = {}
+  const parentId = async (parentPath: string) => {
+    if (!pageIds[parentPath]) {
+      const { docs } = await payload.find({ collection: 'pages', where: { path: { equals: parentPath } }, limit: 1, depth: 0 })
+      if (docs[0]) pageIds[parentPath] = docs[0].id as number
+    }
+    return pageIds[parentPath] ?? null
+  }
   for (const pg of want('pages') ? pages : []) {
     try {
       const docData = {
         title: pg.title,
         slug: pg.slug,
-        parent: pg.parentPath ? (pageIds[pg.parentPath] ?? null) : null,
+        parent: pg.parentPath ? await parentId(pg.parentPath) : null,
         layout: await resolve(pg.layout),
         meta: await metaOf(pg.meta),
         _status: 'published',

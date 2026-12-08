@@ -37,14 +37,44 @@ export const HomeHero: Block = {
         { name: 'headingLine2', type: 'text', admin: { description: 'Second line (green).' } },
       ],
     },
-    { name: 'subheading', type: 'text' },
+    {
+      name: 'subheading',
+      type: 'textarea',
+      admin: { description: 'Say how you deliver what the heading promises: who it is for, where, and why you.' },
+    },
     linkArray('links', 'Buttons', 2),
+    {
+      name: 'ctaNote',
+      type: 'text',
+      admin: { description: 'Short line under the buttons that answers the main reason not to click, e.g. "Free quotes · 24/7 call-outs".' },
+    },
     link({ name: 'mobileCall', label: 'Call link (mobile only)' }),
+    {
+      type: 'collapsible',
+      label: 'Social proof',
+      admin: { initCollapsed: true, description: 'Shown under the buttons so the promise is believable at a glance.' },
+      fields: [
+        { name: 'ratingText', type: 'text', admin: { description: 'Shown next to five stars, e.g. "Rated 4.8 on Google".' } },
+        {
+          name: 'proofLogos',
+          type: 'upload',
+          relationTo: 'media',
+          hasMany: true,
+          admin: { description: 'Accreditation logos (CHAS, NPTA…).' },
+        },
+      ],
+    },
+    {
+      name: 'photo',
+      type: 'upload',
+      relationTo: 'media',
+      admin: { description: 'Real photo of the team or the work, shown beside the heading. When set, it replaces the background image.' },
+    },
     {
       name: 'image',
       type: 'upload',
       relationTo: 'media',
-      admin: { description: 'Wide background image (the insects and green circles).' },
+      admin: { description: 'Wide background image (the insects and green circles). Only used when no photo is set.' },
     },
   ],
 }

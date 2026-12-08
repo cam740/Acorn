@@ -11,13 +11,13 @@
      "blockType": "homeHero",
      "headingLine1": "Environmental Problem?",
      "headingLine2": "We'll sort it.",
-     "subheading": "Pest Control & Water Hygiene Experts",
+     "subheading": "Pest control and water hygiene for homes and businesses across the North West & Yorkshire. Family-run since 1990, fully accredited and on call 24/7.",
      "links": [
       {
        "link": {
         "type": "custom",
         "url": "/contact-us",
-        "label": "Book an appointment",
+        "label": "Get a free quote",
         "newTab": false,
         "appearance": "primary"
        }
@@ -41,6 +41,34 @@
      "image": {
       "$media": "https://www.acornenvironment.com/wp-content/uploads/2022/09/main-hero.jpg",
       "alt": ""
+     },
+     "ctaNote": "Free quotes · Free expert advice · 24/7 emergency call-outs",
+     "ratingText": "Rated 4.8 on Google",
+     "proofLogos": [
+      {
+       "$media": "https://www.acornenvironment.com/wp-content/uploads/2026/11/image.png",
+       "alt": ""
+      },
+      {
+       "$media": "https://www.acornenvironment.com/wp-content/uploads/2026/11/image-2.png",
+       "alt": ""
+      },
+      {
+       "$media": "https://www.acornenvironment.com/wp-content/uploads/2026/11/image-1.png",
+       "alt": ""
+      },
+      {
+       "$media": "https://www.acornenvironment.com/wp-content/uploads/2026/11/image-3.png",
+       "alt": ""
+      },
+      {
+       "$media": "https://www.acornenvironment.com/wp-content/uploads/2026/11/image-4.png",
+       "alt": ""
+      }
+     ],
+     "photo": {
+      "$media": "https://www.acornenvironment.com/wp-content/uploads/2022/09/acornvan.jpg",
+      "alt": "An Acorn Environment Services van on a job"
      }
     },
     {
@@ -59,42 +87,57 @@
      }
     },
     {
-     "blockType": "logos",
-     "heading": "Our Accreditations",
-     "headingSize": "small",
-     "intro": "",
-     "logos": [
+     "blockType": "columns",
+     "style": "cards",
+     "heading": "Our services",
+     "subheading": "Pest Control & Specialist Cleaning",
+     "intro_html": "",
+     "items": [
       {
-       "image": {
-        "$media": "https://www.acornenvironment.com/wp-content/uploads/2026/11/image.png",
-        "alt": ""
+       "title": "Pests",
+       "colour": "primary",
+       "content_html": "<p>Our pest control services deal with every aspect of pest infestation removal. We’ll provide an initial report, remove them, and then advise on how you can keep them from coming back in the future. For pest removal in your home or commercial property, no matter the size or nature of the infestation, trust Acorn Environment Services Ltd.</p>",
+       "link": {
+        "type": "custom",
+        "url": "/pest-services",
+        "label": "Learn more",
+        "newTab": false
        }
       },
       {
-       "image": {
-        "$media": "https://www.acornenvironment.com/wp-content/uploads/2026/11/image-2.png",
-        "alt": ""
+       "title": "Water Hygiene",
+       "colour": "tertiary",
+       "content_html": "<p>We offer a wide range of water hygiene services, including Legionella risk assessment, water sampling, and the cleaning &amp; disinfection of water tanks. We carry out in-depth audits and follow strict health and safety guidelines designed to keep your water supply safe and hygienic. We also offer bespoke packages for our clients when needed.</p>",
+       "link": {
+        "type": "custom",
+        "url": "/water-hygiene",
+        "label": "Learn more",
+        "newTab": false
        }
       },
       {
-       "image": {
-        "$media": "https://www.acornenvironment.com/wp-content/uploads/2026/11/image-1.png",
-        "alt": ""
-       }
-      },
-      {
-       "image": {
-        "$media": "https://www.acornenvironment.com/wp-content/uploads/2026/11/image-3.png",
-        "alt": ""
-       }
-      },
-      {
-       "image": {
-        "$media": "https://www.acornenvironment.com/wp-content/uploads/2026/11/image-4.png",
-        "alt": ""
+       "title": "Fully Accredited",
+       "colour": "light",
+       "content_html": "<p>We are proudly accredited by leading industry bodies including CHAS, Constructionline, SafeContractor, and the Legionella Control Association. These certifications demonstrate our commitment to safety, compliance, and delivering the highest standards in environmental and pest control services.</p>",
+       "link": {
+        "type": "custom",
+        "url": "/about-us",
+        "label": "About Us",
+        "newTab": false
        }
       }
-     ]
+     ],
+     "cta": {
+      "heading": "Speak to a specialist today",
+      "content_html": "<p>Whatever hygiene improvement requirements you may have – from pest removal to commercial cleaning – we want to help. Speak to one of our specialists today to take the first steps towards a cleaner future.</p>",
+      "link": {
+       "type": "custom",
+       "url": "tel:01614837112",
+       "label": "Call 0161 483 7112",
+       "newTab": false
+      }
+     },
+     "showCta": true
     },
     {
      "blockType": "textImage",
@@ -175,59 +218,6 @@
      ]
     },
     {
-     "blockType": "columns",
-     "style": "cards",
-     "heading": "Our services",
-     "subheading": "Pest Control & Specialist Cleaning",
-     "intro_html": "",
-     "items": [
-      {
-       "title": "Pests",
-       "colour": "primary",
-       "content_html": "<p>Our pest control services deal with every aspect of pest infestation removal. We’ll provide an initial report, remove them, and then advise on how you can keep them from coming back in the future. For pest removal in your home or commercial property, no matter the size or nature of the infestation, trust Acorn Environment Services Ltd.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/pest-services",
-        "label": "Learn more",
-        "newTab": false
-       }
-      },
-      {
-       "title": "Water Hygiene",
-       "colour": "tertiary",
-       "content_html": "<p>We offer a wide range of water hygiene services, including Legionella risk assessment, water sampling, and the cleaning &amp; disinfection of water tanks. We carry out in-depth audits and follow strict health and safety guidelines designed to keep your water supply safe and hygienic. We also offer bespoke packages for our clients when needed.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/water-hygiene",
-        "label": "Learn more",
-        "newTab": false
-       }
-      },
-      {
-       "title": "Fully Accredited",
-       "colour": "light",
-       "content_html": "<p>We are proudly accredited by leading industry bodies including CHAS, Constructionline, SafeContractor, and the Legionella Control Association. These certifications demonstrate our commitment to safety, compliance, and delivering the highest standards in environmental and pest control services.</p>",
-       "link": {
-        "type": "custom",
-        "url": "/about-us",
-        "label": "About Us",
-        "newTab": false
-       }
-      }
-     ],
-     "cta": {
-      "heading": "Speak to a specialist today",
-      "content_html": "<p>Whatever hygiene improvement requirements you may have – from pest removal to commercial cleaning – we want to help. Speak to one of our specialists today to take the first steps towards a cleaner future.</p>",
-      "link": {
-       "type": "custom",
-       "url": "tel:01614837112",
-       "label": "Call 0161 483 7112",
-       "newTab": false
-      }
-     },
-     "showCta": true
-    },
-    {
      "blockType": "usps",
      "heading": "How it works",
      "text": "Let Acorn’s experts handle the situation",
@@ -268,7 +258,7 @@
       "alt": "Acorn Van in Snow"
      },
      "logos": [],
-     "content_html": "<h2>Complying with water hygiene regulations</h2><p>Legionella is a potentially deadly bacteria that can grow in hot and cold water systems if they are not regularly risk assessed and monitored accordingly. Through pre-planned visit management, our experienced engineers can complete all checks and evaluations according to stringent HSE ACOP L8 and HSG 274 Part 2 guidelines and leave your systems Legionnella-free.</p><p>Following a successful assessment, your water systems will be fit for purpose, your residents will not be at risk, and you won’t be fined for failing a <a href=\"/water-hygiene/legionella-water-testing\">legionella test</a>. If you need to book a water hygiene inspection, hit the link below.</p>",
+     "content_html": "<h2>Complying with water hygiene regulations</h2><p>Legionella is a potentially deadly bacteria that can grow in hot and cold water systems if they are not regularly risk assessed and monitored accordingly. Through pre-planned visit management, our experienced engineers can complete all checks and evaluations according to stringent HSE ACOP L8 and HSG 274 Part 2 guidelines and leave your systems Legionella-free.</p><p>Following a successful assessment, your water systems will be fit for purpose, your residents will not be at risk, and you won’t be fined for failing a <a href=\"/water-hygiene/legionella-water-testing\">legionella test</a>. If you need to book a water hygiene inspection, hit the link below.</p>",
      "features": [],
      "links": [
       {
@@ -281,6 +271,18 @@
        }
       }
      ]
+    },
+    {
+     "blockType": "reviews",
+     "heading": "What they say",
+     "logo": {
+      "$media": "https://www.acornenvironment.com/wp-content/uploads/2022/09/trustpilot-1.svg",
+      "alt": "Trust Pilot"
+     },
+     "backgroundImage": {
+      "$media": "https://www.acornenvironment.com/wp-content/uploads/2022/09/couple.jpg",
+      "alt": "Customer reviews"
+     }
     },
     {
      "blockType": "areas",
@@ -393,6 +395,74 @@
      ]
     },
     {
+     "blockType": "faq",
+     "heading": "Frequently asked questions",
+     "items": [
+      {
+       "question": "Are Acorn able to attend a job any time?",
+       "answer_html": "<p>At Acorn, we offer a 24 hour call out service. This allows us to help you at any time, day or night, when you need it most. Our trusty team can solve your problem on site without having to wait.</p>"
+      },
+      {
+       "question": "How quickly can emergency pest control get to you?",
+       "answer_html": "<p>Emergency pest control can usually attend the same day or within 24 hours, depending on location, technician availability, pest type and level of risk. Urgent cases are prioritised, including active rodent sightings, wasp nests in high-traffic areas, and pest activity in food, healthcare or industrial settings.</p>"
+      },
+      {
+       "question": "What types of businesses do you work with?",
+       "answer_html": "<p>We work with restaurants, cafes, takeaways, hotels, food manufacturers, food warehouses, care homes, NHS facilities, schools, colleges, offices, retail units, shopping centres and commercial landlords across the North West and Yorkshire. If you have a specific property type or situation in mind, call our team on 0161 483 7112 and we will confirm how we can help.</p>"
+      },
+      {
+       "question": "Do you provide ongoing pest management contracts?",
+       "answer_html": "<p>Yes. We offer commercial pest management contracts for all types of businesses, including food manufacturers, restaurants, hotels, care homes, warehouses, offices and commercial landlords. Contracts include scheduled monitoring visits at agreed intervals, rapid response for pest activity identified between visits, full written documentation, and a named account contact.</p>"
+      },
+      {
+       "question": "Do I legally need water hygiene monitoring?",
+       "answer_html": "<p>Yes. Under UK health and safety law, Duty Holders (including employers, landlords and facilities managers) must monitor their building’s water hygiene to help keep control measures in place and spot any risks that come about before they lead to illness or non-compliance.</p>"
+      },
+      {
+       "question": "How flexible is the service you offer?",
+       "answer_html": "<p>Our in-house planning team will aid in working around your busy schedule. This helps to provide little disruption to your daily life, while getting the job done.</p>"
+      }
+     ]
+    },
+    {
+     "blockType": "formBlock",
+     "style": "dark",
+     "content_html": "<h2>Speak to a specialist today</h2><p>Discover how we can help</p><ul><li>A FREE quote for the problem at your property</li><li>FREE professional advice if you aren’t sure which service you need</li><li>24/7 emergency support from our highly knowledgeable team</li><li>Over three decades of experience, fully accredited</li></ul>",
+     "phoneLink": {
+      "type": "custom",
+      "url": "tel:01614837112%20",
+      "label": "Call 0161 483 7112",
+      "newTab": false
+     },
+     "form": {
+      "$form": "gf3"
+     }
+    },
+    {
+     "blockType": "textImage",
+     "style": "contained",
+     "background": "white",
+     "imagePosition": "right",
+     "image": {
+      "$media": "https://www.acornenvironment.com/wp-content/uploads/2023/06/Group-80.jpg",
+      "alt": "Why Choose Acorn?"
+     },
+     "logos": [],
+     "content_html": "<h2>Who we are</h2><p>Acorn started out as a small family-run business which was formed in 1990. At first, Acorn only specialised in <a href=\"/pest-services\">Pest Control</a>. However, due to the Chairman’s drive and expertise, Acorn expanded its service offering cleaning and clearances, part of their daily routine. In October 2021 Acorn expanded into the <a href=\"/water-hygiene\">water hygiene sector</a> and has qualified operatives with over 25 years of experience in the industry.</p><p>Acorn has become a successful environmental service company; offering a great range of services to cover all areas, both internal and external for all types of industries, commercial, public and private clients within the North West and beyond, Acorn has more than 200 clients and employs 40 specialist staff members in their field.</p><p>Acorn is a family-orientated environmental service company who are happy to assist with any problem. Its target to make a difference to the environment drives its vision to<strong> REACT, COMMUNICATE and DELIVER</strong> the best service possible to its growing client portfolio.</p>",
+     "features": [],
+     "links": [
+      {
+       "link": {
+        "type": "custom",
+        "url": "/about-us",
+        "label": "More about Acorn",
+        "newTab": false,
+        "appearance": "outline"
+       }
+      }
+     ]
+    },
+    {
      "blockType": "sponsor",
      "content_html": "<h2>WINWICK SPARTANS F.C.</h2><p>Acorn Environmental is proud to support Winwick Spartans FC as part of our commitment to investing in the local community. We are delighted to sponsor the club and help provide opportunities for current and future generations of Spartans to develop both on and off the pitch.</p>",
      "backgroundImage": {
@@ -414,42 +484,9 @@
      }
     },
     {
-     "blockType": "reviews",
-     "heading": "What they say",
-     "logo": {
-      "$media": "https://www.acornenvironment.com/wp-content/uploads/2022/09/trustpilot-1.svg",
-      "alt": "Trust Pilot"
-     },
-     "backgroundImage": {
-      "$media": "https://www.acornenvironment.com/wp-content/uploads/2022/09/couple.jpg",
-      "alt": "Customer reviews"
-     }
-    },
-    {
      "blockType": "latestPosts",
      "heading": "Industry news",
      "limit": 8
-    },
-    {
-     "blockType": "imageBlock",
-     "image": {
-      "$media": "https://www.acornenvironment.com/wp-content/uploads/2023/06/Group-80.jpg",
-      "alt": "Why Choose Acorn?"
-     }
-    },
-    {
-     "blockType": "formBlock",
-     "style": "dark",
-     "content_html": "<h2>Speak to a specialist today</h2><p>Discover how we can help</p>",
-     "phoneLink": {
-      "type": "custom",
-      "url": "tel:01614837112%20",
-      "label": "Call 0161 483 7112",
-      "newTab": false
-     },
-     "form": {
-      "$form": "gf3"
-     }
     }
    ],
    "meta": {

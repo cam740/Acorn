@@ -218,6 +218,9 @@ export interface HomeHeroBlock {
    * Second line (green).
    */
   headingLine2?: string | null;
+  /**
+   * Say how you deliver what the heading promises: who it is for, where, and why you.
+   */
   subheading?: string | null;
   links?:
     | {
@@ -240,6 +243,10 @@ export interface HomeHeroBlock {
         id?: string | null;
       }[]
     | null;
+  /**
+   * Short line under the buttons that answers the main reason not to click, e.g. "Free quotes · 24/7 call-outs".
+   */
+  ctaNote?: string | null;
   mobileCall?: {
     type?: ('reference' | 'custom') | null;
     newTab?: boolean | null;
@@ -256,7 +263,19 @@ export interface HomeHeroBlock {
     label?: string | null;
   };
   /**
-   * Wide background image (the insects and green circles).
+   * Shown next to five stars, e.g. "Rated 4.8 on Google".
+   */
+  ratingText?: string | null;
+  /**
+   * Accreditation logos (CHAS, NPTA…).
+   */
+  proofLogos?: (number | Media)[] | null;
+  /**
+   * Real photo of the team or the work, shown beside the heading. When set, it replaces the background image.
+   */
+  photo?: (number | null) | Media;
+  /**
+   * Wide background image (the insects and green circles). Only used when no photo is set.
    */
   image?: (number | null) | Media;
   id?: string | null;
@@ -1579,6 +1598,7 @@ export interface HomeHeroBlockSelect<T extends boolean = true> {
             };
         id?: T;
       };
+  ctaNote?: T;
   mobileCall?:
     | T
     | {
@@ -1588,6 +1608,9 @@ export interface HomeHeroBlockSelect<T extends boolean = true> {
         url?: T;
         label?: T;
       };
+  ratingText?: T;
+  proofLogos?: T;
+  photo?: T;
   image?: T;
   id?: T;
   blockName?: T;
