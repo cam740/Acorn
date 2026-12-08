@@ -7,7 +7,8 @@
  * updated in place, so it is safe to re-run after re-scraping.
  *
  * SEED_ONLY=globals,redirects  limits the run to some steps
- * (media, forms, testimonials, pages, posts, globals, redirects).
+ * (media, forms, testimonials, pages, posts, globals, redirects). Forms that are not
+ * re-imported are still looked up so page blocks can link to them.
  * SEED_PAGES=/,/about-us  limits the pages step to those paths, so other pages keep their admin edits.
  */
 import crypto from 'crypto'
@@ -356,6 +357,12 @@ async function seedForms() {
       for (const k of Object.keys(out)) if (out[k] === null) delete out[k]
       return out
     })
+    if (!want('forms')) {
+      // Only look the form up so page blocks can point at it; leave admin edits alone.
+      const { docs } = await payload.find({ collection: 'forms', where: { title: { equals: f.title } }, limit: 1, depth: 0 })
+      if (docs[0]) formIds[key] = docs[0].id as number
+      continue
+    }
     const redirect = FORM_REDIRECTS[key]
     const doc = await upsert(
       'forms',
@@ -482,7 +489,7 @@ async function main() {
   }
 
   const catIds: Record<string, number> = {}
-  for (const post of data.posts)
+  for (const post of want('posts') ? data.posts : [])
     for (const c of post.categories) {
       if (catIds[c.slug]) continue
       const doc = await upsert('categories', { slug: { equals: c.slug } }, { title: c.title, slug: c.slug })
