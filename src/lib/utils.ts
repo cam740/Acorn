@@ -57,3 +57,20 @@ export const formatDate = (d?: string | null) => {
   const month = date.toLocaleString('en-GB', { month: 'long', timeZone: 'UTC' })
   return `${month} ${day}${suffix}, ${date.getUTCFullYear()}`
 }
+
+/** "How do I test?" -> "how-do-i-test". Used for heading anchors. */
+export const slugify = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/&[a-z]+;/g, '')
+    .replace(/[’']/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+
+/** Plain text of a Lexical node tree. */
+export const lexicalText = (node: unknown): string => {
+  const n = node as { text?: string; children?: unknown[] } | null
+  if (!n) return ''
+  if (typeof n.text === 'string') return n.text
+  return (n.children || []).map(lexicalText).join('')
+}

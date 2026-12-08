@@ -1,5 +1,7 @@
 import type { Block, Field } from 'payload'
 
+import { serviceBlocks } from './service'
+
 import { link, linkArray } from '@/fields/link'
 
 /**
@@ -528,7 +530,9 @@ export const PostGrid: Block = {
   labels: { singular: 'Post list (blog index)', plural: 'Post lists' },
   fields: [
     { name: 'heading', type: 'text', defaultValue: 'Help and Guidance' },
-    { name: 'perPage', type: 'number', defaultValue: 12, min: 3, max: 48 },
+    { name: 'intro', type: 'textarea', admin: { description: 'Optional text under the heading.' } },
+    link({ name: 'parentCrumb', label: 'Parent breadcrumb', withLabel: true }),
+    { name: 'perPage', type: 'number', defaultValue: 24, min: 3, max: 48 },
   ],
 }
 
@@ -555,4 +559,5 @@ export const layoutBlocks: Block[] = [
   MapBlock,
   LatestPosts,
   PostGrid,
+  ...serviceBlocks,
 ]

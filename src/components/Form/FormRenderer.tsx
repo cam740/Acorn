@@ -3,7 +3,7 @@
 import { RichText as LexicalRichText } from '@payloadcms/richtext-lexical/react'
 import type { SerializedEditorState } from '@payloadcms/richtext-lexical/lexical'
 import { useRouter } from 'next/navigation'
-import { type FormEvent, useState } from 'react'
+import { type FormEvent, type ReactNode, useState } from 'react'
 
 import type { Form } from '@/payload-types'
 import { cn } from '@/lib/utils'
@@ -15,6 +15,14 @@ type Props = {
   /** Text colour scheme: labels and the outline button turn white on navy. */
   tone?: 'light' | 'dark'
   className?: string
+  /** Extra values sent with every submission, e.g. { service: 'Rat control' }. */
+  extra?: Record<string, string>
+  /** Overrides the form's own button text. */
+  submitLabel?: string
+  /** Replaces the default button classes. */
+  buttonClassName?: string
+  /** Shown under the button. */
+  footer?: ReactNode
 }
 
 type FormField = NonNullable<Form['fields']>[number]
@@ -27,7 +35,7 @@ const widthClass = (f: FormField, layout: Props['layout']) => {
   return 'col-span-12'
 }
 
-export function FormRenderer({ form, layout = 'stack', tone = 'light', className }: Props) {
+export function FormRenderer({ form, layout = 'stack', tone = 'light', className, extra, submitLabel, buttonClassName, footer }: Props) {
   const router = useRouter()
   const [status, setStatus] = useState<'idle' | 'loading' | 'done' | 'error'>('idle')
   const [error, setError] = useState<string | null>(null)
@@ -45,6 +53,7 @@ export function FormRenderer({ form, layout = 'stack', tone = 'light', className
         const v = fd.get(name)
         return { field: name, value: f.blockType === 'checkbox' ? (v ? 'Yes' : 'No') : String(v ?? '') }
       })
+    for (const [field, value] of Object.entries(extra || {})) if (value) submissionData.push({ field, value })
     try {
       const res = await fetch('/api/form-submissions', {
         method: 'POST',
@@ -175,15 +184,19 @@ export function FormRenderer({ form, layout = 'stack', tone = 'light', className
         <button
           type="submit"
           disabled={status === 'loading'}
-          className={cn(
-            'button w-full whitespace-nowrap',
-            inline ? 'h-12 !py-0 lg:h-16' : 'lg:!w-auto',
-            dark || inline ? 'border-white text-white hover:bg-white hover:text-tertiary' : 'button--secondary',
-          )}
+          className={
+            buttonClassName ||
+            cn(
+              'button w-full whitespace-nowrap',
+              inline ? 'h-12 !py-0 lg:h-16' : 'lg:!w-auto',
+              dark || inline ? 'border-white text-white hover:bg-white hover:text-tertiary' : 'button--secondary',
+            )
+          }
         >
-          {status === 'loading' ? 'Sending…' : form.submitButtonLabel || 'Submit'}
+          {status === 'loading' ? 'Sending…' : submitLabel || form.submitButtonLabel || 'Submit'}
         </button>
       </div>
+      {footer}
       {error ? <p className="mt-3 mb-0 text-sm font-bold text-red-600">{error}</p> : null}
     </form>
   )

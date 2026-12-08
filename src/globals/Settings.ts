@@ -67,7 +67,7 @@ export const Settings: GlobalConfig = {
                 {
                   type: 'row',
                   fields: [
-                    { name: 'breadcrumbLabel', type: 'text', defaultValue: 'Help & Advice' },
+                    { name: 'breadcrumbLabel', type: 'text', defaultValue: 'Help and Guidance' },
                     { name: 'indexPath', type: 'text', defaultValue: '/help-and-advice' },
                   ],
                 },

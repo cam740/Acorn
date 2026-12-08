@@ -5,7 +5,7 @@ import {
   RichText as LexicalRichText,
 } from '@payloadcms/richtext-lexical/react'
 
-import { cn, localiseUrl, youtubeId } from '@/lib/utils'
+import { cn, lexicalText, localiseUrl, slugify, youtubeId } from '@/lib/utils'
 
 import { Media } from './Media'
 
@@ -64,18 +64,34 @@ const converters: JSXConvertersFunction = ({ defaultConverters }) => ({
   },
 })
 
+/** Same converters, plus an id on every h2 so a table of contents can link to it. */
+const withHeadingIds: JSXConvertersFunction = (args) => {
+  const base = converters(args)
+  return {
+    ...base,
+    heading: ({ node, nodesToJSX }) => {
+      const Tag = (node as { tag: 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' }).tag
+      const children = nodesToJSX({ nodes: node.children })
+      if (Tag !== 'h2') return <Tag>{children}</Tag>
+      return <Tag id={slugify(lexicalText(node))}>{children}</Tag>
+    },
+  }
+}
+
 type Props = {
   data?: SerializedEditorState | Record<string, unknown> | null
   className?: string
   styled?: boolean
+  /** Give each h2 an id built from its text (for a table of contents). */
+  headingIds?: boolean
 }
 
-export function RichText({ data, className, styled }: Props) {
+export function RichText({ data, className, styled, headingIds }: Props) {
   if (!data || typeof data !== 'object' || !('root' in data)) return null
   return (
     <LexicalRichText
       data={data as SerializedEditorState}
-      converters={converters}
+      converters={headingIds ? withHeadingIds : converters}
       disableContainer={false}
       className={cn('wysiwyg', styled && 'styled', className)}
     />

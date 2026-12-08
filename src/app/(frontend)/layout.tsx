@@ -11,6 +11,7 @@ import { getServerURL } from '@/lib/serverURL'
 import type { Media } from '@/payload-types'
 
 import './globals.css'
+import './service.css'
 
 export async function generateMetadata(): Promise<Metadata> {
   const { settings } = await getGlobals()

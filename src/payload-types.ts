@@ -170,6 +170,19 @@ export interface Page {
         | MapBlock
         | LatestPostsBlock
         | PostGridBlock
+        | SvcHeroBlock
+        | SvcTrustBlock
+        | SvcReviewsBlock
+        | SvcGridBlock
+        | SvcPanelsBlock
+        | SvcRowsBlock
+        | SvcIconCardsBlock
+        | SvcProcessBlock
+        | SvcCtaBlock
+        | SvcFaqBlock
+        | SvcFormBlock
+        | SvcCardsBlock
+        | SvcAreasBlock
       )[]
     | null;
   /**
@@ -316,6 +329,19 @@ export interface Post {
         | MapBlock
         | LatestPostsBlock
         | PostGridBlock
+        | SvcHeroBlock
+        | SvcTrustBlock
+        | SvcReviewsBlock
+        | SvcGridBlock
+        | SvcPanelsBlock
+        | SvcRowsBlock
+        | SvcIconCardsBlock
+        | SvcProcessBlock
+        | SvcCtaBlock
+        | SvcFaqBlock
+        | SvcFormBlock
+        | SvcCardsBlock
+        | SvcAreasBlock
       )[]
     | null;
   featuredImage?: (number | null) | Media;
@@ -324,6 +350,23 @@ export interface Post {
    * Shown in the header, e.g. "3 minutes". Leave empty to hide.
    */
   readingTime?: string | null;
+  /**
+   * e.g. "Related Legionella guides". The section is hidden when no posts are picked.
+   */
+  relatedHeading?: string | null;
+  relatedPosts?: (number | Post)[] | null;
+  /**
+   * Leave empty to use the general "Speak to a specialist today" wording.
+   */
+  cta?: {
+    heading?: string | null;
+    text?: string | null;
+    buttonLabel?: string | null;
+    /**
+     * Sent with each enquiry, e.g. "Legionella testing".
+     */
+    service?: string | null;
+  };
   /**
    * URL segment. Generated from the title if left empty.
    */
@@ -1332,10 +1375,1060 @@ export interface LatestPostsBlock {
  */
 export interface PostGridBlock {
   heading?: string | null;
+  /**
+   * Optional text under the heading.
+   */
+  intro?: string | null;
+  parentCrumb?: {
+    type?: ('reference' | 'custom') | null;
+    newTab?: boolean | null;
+    reference?:
+      | ({
+          relationTo: 'pages';
+          value: number | Page;
+        } | null)
+      | ({
+          relationTo: 'posts';
+          value: number | Post;
+        } | null);
+    url?: string | null;
+    label?: string | null;
+  };
   perPage?: number | null;
   id?: string | null;
   blockName?: string | null;
   blockType: 'postGrid';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcHeroBlock".
+ */
+export interface SvcHeroBlock {
+  heading: string;
+  content?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  links?:
+    | {
+        link?: {
+          type?: ('reference' | 'custom') | null;
+          newTab?: boolean | null;
+          reference?:
+            | ({
+                relationTo: 'pages';
+                value: number | Page;
+              } | null)
+            | ({
+                relationTo: 'posts';
+                value: number | Post;
+              } | null);
+          url?: string | null;
+          label?: string | null;
+          appearance?: ('primary' | 'secondary' | 'outline' | 'white') | null;
+        };
+        id?: string | null;
+      }[]
+    | null;
+  photo?: (number | null) | Media;
+  showBreadcrumbs?: boolean | null;
+  dark?: boolean | null;
+  /**
+   * e.g. "4.8 on Google". Leave empty to hide the proof row.
+   */
+  ratingText?: string | null;
+  proofLogos?: (number | Media)[] | null;
+  id?: string | null;
+  blockName?: string | null;
+  blockType: 'svcHero';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcTrustBlock".
+ */
+export interface SvcTrustBlock {
+  items?:
+    | {
+        /**
+         * Icon name: droppings, gnaw, sound, smell, burrow, smear, box, siren, award, rat, mouse, wasp, ant, cockroach, flea, fly, squirrel, mole, bird, bell, search, building, hotel, farm, warehouse, contract, home, shield, medal, doc, clock, phone, pin, drop, alert, pound, camera, check, users, cap, heart, flask, wrench, calendar, map.
+         */
+        icon?: string | null;
+        /**
+         * Shown instead of the icon.
+         */
+        logo?: (number | null) | Media;
+        title: string;
+        text?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  id?: string | null;
+  blockName?: string | null;
+  blockType: 'svcTrust';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcReviewsBlock".
+ */
+export interface SvcReviewsBlock {
+  /**
+   * Optional heading above the reviews.
+   */
+  heading?: string | null;
+  kicker?: string | null;
+  /**
+   * e.g. 4.8
+   */
+  score?: string | null;
+  /**
+   * e.g. "Rated on Google"
+   */
+  scoreLabel?: string | null;
+  reviewsLink?: {
+    type?: ('reference' | 'custom') | null;
+    newTab?: boolean | null;
+    reference?:
+      | ({
+          relationTo: 'pages';
+          value: number | Page;
+        } | null)
+      | ({
+          relationTo: 'posts';
+          value: number | Post;
+        } | null);
+    url?: string | null;
+    label?: string | null;
+  };
+  /**
+   * Leave empty to show every testimonial.
+   */
+  testimonials?: (number | Testimonial)[] | null;
+  id?: string | null;
+  blockName?: string | null;
+  blockType: 'svcReviews';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcGridBlock".
+ */
+export interface SvcGridBlock {
+  heading?: string | null;
+  /**
+   * Section id for #links.
+   */
+  anchor?: string | null;
+  intro?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  grey?: boolean | null;
+  items?:
+    | {
+        /**
+         * Icon name: droppings, gnaw, sound, smell, burrow, smear, box, siren, award, rat, mouse, wasp, ant, cockroach, flea, fly, squirrel, mole, bird, bell, search, building, hotel, farm, warehouse, contract, home, shield, medal, doc, clock, phone, pin, drop, alert, pound, camera, check, users, cap, heart, flask, wrench, calendar, map.
+         */
+        icon?: string | null;
+        title: string;
+        text?: string | null;
+        link?: {
+          type?: ('reference' | 'custom') | null;
+          newTab?: boolean | null;
+          reference?:
+            | ({
+                relationTo: 'pages';
+                value: number | Page;
+              } | null)
+            | ({
+                relationTo: 'posts';
+                value: number | Post;
+              } | null);
+          url?: string | null;
+          label?: string | null;
+        };
+        /**
+         * Leave empty, or "featured" (navy) or "ghost" (dashed outline).
+         */
+        variant?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  sectorHeading?: string | null;
+  sectors?:
+    | {
+        /**
+         * Icon name: droppings, gnaw, sound, smell, burrow, smear, box, siren, award, rat, mouse, wasp, ant, cockroach, flea, fly, squirrel, mole, bird, bell, search, building, hotel, farm, warehouse, contract, home, shield, medal, doc, clock, phone, pin, drop, alert, pound, camera, check, users, cap, heart, flask, wrench, calendar, map.
+         */
+        icon?: string | null;
+        link?: {
+          type?: ('reference' | 'custom') | null;
+          newTab?: boolean | null;
+          reference?:
+            | ({
+                relationTo: 'pages';
+                value: number | Page;
+              } | null)
+            | ({
+                relationTo: 'posts';
+                value: number | Post;
+              } | null);
+          url?: string | null;
+          label?: string | null;
+        };
+        id?: string | null;
+      }[]
+    | null;
+  id?: string | null;
+  blockName?: string | null;
+  blockType: 'svcGrid';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcPanelsBlock".
+ */
+export interface SvcPanelsBlock {
+  heading?: string | null;
+  /**
+   * Section id for #links.
+   */
+  anchor?: string | null;
+  intro?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  grey?: boolean | null;
+  panels?:
+    | {
+        /**
+         * Icon name: droppings, gnaw, sound, smell, burrow, smear, box, siren, award, rat, mouse, wasp, ant, cockroach, flea, fly, squirrel, mole, bird, bell, search, building, hotel, farm, warehouse, contract, home, shield, medal, doc, clock, phone, pin, drop, alert, pound, camera, check, users, cap, heart, flask, wrench, calendar, map.
+         */
+        icon?: string | null;
+        title: string;
+        content?: {
+          root: {
+            type: string;
+            children: {
+              type: any;
+              version: number;
+              [k: string]: unknown;
+            }[];
+            direction: ('ltr' | 'rtl') | null;
+            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            indent: number;
+            version: number;
+          };
+          [k: string]: unknown;
+        } | null;
+        links?:
+          | {
+              link?: {
+                type?: ('reference' | 'custom') | null;
+                newTab?: boolean | null;
+                reference?:
+                  | ({
+                      relationTo: 'pages';
+                      value: number | Page;
+                    } | null)
+                  | ({
+                      relationTo: 'posts';
+                      value: number | Post;
+                    } | null);
+                url?: string | null;
+                label?: string | null;
+                appearance?: ('primary' | 'secondary' | 'outline' | 'white') | null;
+              };
+              id?: string | null;
+            }[]
+          | null;
+        id?: string | null;
+      }[]
+    | null;
+  after?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  id?: string | null;
+  blockName?: string | null;
+  blockType: 'svcPanels';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcRowsBlock".
+ */
+export interface SvcRowsBlock {
+  heading?: string | null;
+  /**
+   * Section id for #links.
+   */
+  anchor?: string | null;
+  intro?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  grey?: boolean | null;
+  rows?:
+    | {
+        /**
+         * Small label above the heading, e.g. "Solution 1 of 3".
+         */
+        kicker?: string | null;
+        heading?: string | null;
+        headingLevel?: ('h2' | 'h3') | null;
+        content?: {
+          root: {
+            type: string;
+            children: {
+              type: any;
+              version: number;
+              [k: string]: unknown;
+            }[];
+            direction: ('ltr' | 'rtl') | null;
+            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            indent: number;
+            version: number;
+          };
+          [k: string]: unknown;
+        } | null;
+        /**
+         * Optional expandable sections under the text.
+         */
+        accordion?:
+          | {
+              title: string;
+              content?: {
+                root: {
+                  type: string;
+                  children: {
+                    type: any;
+                    version: number;
+                    [k: string]: unknown;
+                  }[];
+                  direction: ('ltr' | 'rtl') | null;
+                  format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+                  indent: number;
+                  version: number;
+                };
+                [k: string]: unknown;
+              } | null;
+              id?: string | null;
+            }[]
+          | null;
+        more?: {
+          root: {
+            type: string;
+            children: {
+              type: any;
+              version: number;
+              [k: string]: unknown;
+            }[];
+            direction: ('ltr' | 'rtl') | null;
+            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            indent: number;
+            version: number;
+          };
+          [k: string]: unknown;
+        } | null;
+        /**
+         * e.g. "Read more about our approach"
+         */
+        moreLabel?: string | null;
+        /**
+         * Title of a dropdown tick list, e.g. "Our services are for:"
+         */
+        dropTitle?: string | null;
+        dropList?: {
+          root: {
+            type: string;
+            children: {
+              type: any;
+              version: number;
+              [k: string]: unknown;
+            }[];
+            direction: ('ltr' | 'rtl') | null;
+            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            indent: number;
+            version: number;
+          };
+          [k: string]: unknown;
+        } | null;
+        dropOpen?: boolean | null;
+        after?: {
+          root: {
+            type: string;
+            children: {
+              type: any;
+              version: number;
+              [k: string]: unknown;
+            }[];
+            direction: ('ltr' | 'rtl') | null;
+            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            indent: number;
+            version: number;
+          };
+          [k: string]: unknown;
+        } | null;
+        links?:
+          | {
+              link?: {
+                type?: ('reference' | 'custom') | null;
+                newTab?: boolean | null;
+                reference?:
+                  | ({
+                      relationTo: 'pages';
+                      value: number | Page;
+                    } | null)
+                  | ({
+                      relationTo: 'posts';
+                      value: number | Post;
+                    } | null);
+                url?: string | null;
+                label?: string | null;
+                appearance?: ('primary' | 'secondary' | 'outline' | 'white') | null;
+              };
+              id?: string | null;
+            }[]
+          | null;
+        image?: (number | null) | Media;
+        /**
+         * Shown instead of the photo.
+         */
+        linkCards?:
+          | {
+              /**
+               * Icon name: droppings, gnaw, sound, smell, burrow, smear, box, siren, award, rat, mouse, wasp, ant, cockroach, flea, fly, squirrel, mole, bird, bell, search, building, hotel, farm, warehouse, contract, home, shield, medal, doc, clock, phone, pin, drop, alert, pound, camera, check, users, cap, heart, flask, wrench, calendar, map.
+               */
+              icon?: string | null;
+              link?: {
+                type?: ('reference' | 'custom') | null;
+                newTab?: boolean | null;
+                reference?:
+                  | ({
+                      relationTo: 'pages';
+                      value: number | Page;
+                    } | null)
+                  | ({
+                      relationTo: 'posts';
+                      value: number | Post;
+                    } | null);
+                url?: string | null;
+                label?: string | null;
+              };
+              id?: string | null;
+            }[]
+          | null;
+        flip?: boolean | null;
+        anchor?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  id?: string | null;
+  blockName?: string | null;
+  blockType: 'svcRows';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcIconCardsBlock".
+ */
+export interface SvcIconCardsBlock {
+  heading?: string | null;
+  anchor?: string | null;
+  intro?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  grey?: boolean | null;
+  perView?: ('2' | '3' | '4') | null;
+  /**
+   * Grid shows every card without arrows.
+   */
+  layout?: ('carousel' | 'grid') | null;
+  /**
+   * Counter label, e.g. "Sign" gives "Sign 1 of 8". Leave empty for none.
+   */
+  numbered?: string | null;
+  /**
+   * Shows the cards in a grid next to this photo instead of a carousel.
+   */
+  image?: (number | null) | Media;
+  cards?:
+    | {
+        /**
+         * Icon name: droppings, gnaw, sound, smell, burrow, smear, box, siren, award, rat, mouse, wasp, ant, cockroach, flea, fly, squirrel, mole, bird, bell, search, building, hotel, farm, warehouse, contract, home, shield, medal, doc, clock, phone, pin, drop, alert, pound, camera, check, users, cap, heart, flask, wrench, calendar, map.
+         */
+        icon?: string | null;
+        /**
+         * Photo at the top of the card, instead of the icon.
+         */
+        image?: (number | null) | Media;
+        title?: string | null;
+        content?: {
+          root: {
+            type: string;
+            children: {
+              type: any;
+              version: number;
+              [k: string]: unknown;
+            }[];
+            direction: ('ltr' | 'rtl') | null;
+            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            indent: number;
+            version: number;
+          };
+          [k: string]: unknown;
+        } | null;
+        /**
+         * Optional dropdown inside the card, e.g. "This includes".
+         */
+        moreTitle?: string | null;
+        more?: {
+          root: {
+            type: string;
+            children: {
+              type: any;
+              version: number;
+              [k: string]: unknown;
+            }[];
+            direction: ('ltr' | 'rtl') | null;
+            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            indent: number;
+            version: number;
+          };
+          [k: string]: unknown;
+        } | null;
+        id?: string | null;
+      }[]
+    | null;
+  after?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  links?:
+    | {
+        link?: {
+          type?: ('reference' | 'custom') | null;
+          newTab?: boolean | null;
+          reference?:
+            | ({
+                relationTo: 'pages';
+                value: number | Page;
+              } | null)
+            | ({
+                relationTo: 'posts';
+                value: number | Post;
+              } | null);
+          url?: string | null;
+          label?: string | null;
+          appearance?: ('primary' | 'secondary' | 'outline' | 'white') | null;
+        };
+        id?: string | null;
+      }[]
+    | null;
+  stripIcon?: string | null;
+  stripTitle?: string | null;
+  stripText?: string | null;
+  stripLinks?:
+    | {
+        link?: {
+          type?: ('reference' | 'custom') | null;
+          newTab?: boolean | null;
+          reference?:
+            | ({
+                relationTo: 'pages';
+                value: number | Page;
+              } | null)
+            | ({
+                relationTo: 'posts';
+                value: number | Post;
+              } | null);
+          url?: string | null;
+          label?: string | null;
+          appearance?: ('primary' | 'secondary' | 'outline' | 'white') | null;
+        };
+        id?: string | null;
+      }[]
+    | null;
+  accredHeading?: string | null;
+  logos?: (number | Media)[] | null;
+  id?: string | null;
+  blockName?: string | null;
+  blockType: 'svcIconCards';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcProcessBlock".
+ */
+export interface SvcProcessBlock {
+  hideStepLabel?: boolean | null;
+  heading?: string | null;
+  anchor?: string | null;
+  intro?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  grey?: boolean | null;
+  steps?:
+    | {
+        title: string;
+        lead?: {
+          root: {
+            type: string;
+            children: {
+              type: any;
+              version: number;
+              [k: string]: unknown;
+            }[];
+            direction: ('ltr' | 'rtl') | null;
+            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            indent: number;
+            version: number;
+          };
+          [k: string]: unknown;
+        } | null;
+        content?: {
+          root: {
+            type: string;
+            children: {
+              type: any;
+              version: number;
+              [k: string]: unknown;
+            }[];
+            direction: ('ltr' | 'rtl') | null;
+            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            indent: number;
+            version: number;
+          };
+          [k: string]: unknown;
+        } | null;
+        image?: (number | null) | Media;
+        id?: string | null;
+      }[]
+    | null;
+  id?: string | null;
+  blockName?: string | null;
+  blockType: 'svcProcess';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcCtaBlock".
+ */
+export interface SvcCtaBlock {
+  heading?: string | null;
+  /**
+   * Icon name: droppings, gnaw, sound, smell, burrow, smear, box, siren, award, rat, mouse, wasp, ant, cockroach, flea, fly, squirrel, mole, bird, bell, search, building, hotel, farm, warehouse, contract, home, shield, medal, doc, clock, phone, pin, drop, alert, pound, camera, check, users, cap, heart, flask, wrench, calendar, map.
+   */
+  icon?: string | null;
+  content?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  links?:
+    | {
+        link?: {
+          type?: ('reference' | 'custom') | null;
+          newTab?: boolean | null;
+          reference?:
+            | ({
+                relationTo: 'pages';
+                value: number | Page;
+              } | null)
+            | ({
+                relationTo: 'posts';
+                value: number | Post;
+              } | null);
+          url?: string | null;
+          label?: string | null;
+          appearance?: ('primary' | 'secondary' | 'outline' | 'white') | null;
+        };
+        id?: string | null;
+      }[]
+    | null;
+  grey?: boolean | null;
+  dark?: boolean | null;
+  id?: string | null;
+  blockName?: string | null;
+  blockType: 'svcCta';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcFaqBlock".
+ */
+export interface SvcFaqBlock {
+  heading?: string | null;
+  /**
+   * Section id for #links.
+   */
+  anchor?: string | null;
+  intro?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  grey?: boolean | null;
+  items?:
+    | {
+        question: string;
+        answer?: {
+          root: {
+            type: string;
+            children: {
+              type: any;
+              version: number;
+              [k: string]: unknown;
+            }[];
+            direction: ('ltr' | 'rtl') | null;
+            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            indent: number;
+            version: number;
+          };
+          [k: string]: unknown;
+        } | null;
+        id?: string | null;
+      }[]
+    | null;
+  after?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  id?: string | null;
+  blockName?: string | null;
+  blockType: 'svcFaq';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcFormBlock".
+ */
+export interface SvcFormBlock {
+  heading: string;
+  content?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  phoneLink?: {
+    type?: ('reference' | 'custom') | null;
+    newTab?: boolean | null;
+    reference?:
+      | ({
+          relationTo: 'pages';
+          value: number | Page;
+        } | null)
+      | ({
+          relationTo: 'posts';
+          value: number | Post;
+        } | null);
+    url?: string | null;
+    label?: string | null;
+  };
+  form: number | Form;
+  /**
+   * Buttons link here with #book.
+   */
+  anchor?: string | null;
+  /**
+   * Sent with each enquiry, e.g. "Rat control".
+   */
+  service?: string | null;
+  /**
+   * Overrides the form's button text.
+   */
+  submitLabel?: string | null;
+  id?: string | null;
+  blockName?: string | null;
+  blockType: 'svcForm';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcCardsBlock".
+ */
+export interface SvcCardsBlock {
+  heading?: string | null;
+  /**
+   * Section id for #links.
+   */
+  anchor?: string | null;
+  intro?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  grey?: boolean | null;
+  columns?: ('2' | '3' | '4') | null;
+  cards?:
+    | {
+        image?: (number | null) | Media;
+        /**
+         * Icon name: droppings, gnaw, sound, smell, burrow, smear, box, siren, award, rat, mouse, wasp, ant, cockroach, flea, fly, squirrel, mole, bird, bell, search, building, hotel, farm, warehouse, contract, home, shield, medal, doc, clock, phone, pin, drop, alert, pound, camera, check, users, cap, heart, flask, wrench, calendar, map.
+         */
+        icon?: string | null;
+        title: string;
+        text?: {
+          root: {
+            type: string;
+            children: {
+              type: any;
+              version: number;
+              [k: string]: unknown;
+            }[];
+            direction: ('ltr' | 'rtl') | null;
+            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            indent: number;
+            version: number;
+          };
+          [k: string]: unknown;
+        } | null;
+        link?: {
+          type?: ('reference' | 'custom') | null;
+          newTab?: boolean | null;
+          reference?:
+            | ({
+                relationTo: 'pages';
+                value: number | Page;
+              } | null)
+            | ({
+                relationTo: 'posts';
+                value: number | Post;
+              } | null);
+          url?: string | null;
+          label?: string | null;
+        };
+        id?: string | null;
+      }[]
+    | null;
+  links?:
+    | {
+        link?: {
+          type?: ('reference' | 'custom') | null;
+          newTab?: boolean | null;
+          reference?:
+            | ({
+                relationTo: 'pages';
+                value: number | Page;
+              } | null)
+            | ({
+                relationTo: 'posts';
+                value: number | Post;
+              } | null);
+          url?: string | null;
+          label?: string | null;
+          appearance?: ('primary' | 'secondary' | 'outline' | 'white') | null;
+        };
+        id?: string | null;
+      }[]
+    | null;
+  id?: string | null;
+  blockName?: string | null;
+  blockType: 'svcCards';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcAreasBlock".
+ */
+export interface SvcAreasBlock {
+  heading?: string | null;
+  /**
+   * Section id for #links.
+   */
+  anchor?: string | null;
+  intro?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  grey?: boolean | null;
+  regions?:
+    | {
+        link?: {
+          type?: ('reference' | 'custom') | null;
+          newTab?: boolean | null;
+          reference?:
+            | ({
+                relationTo: 'pages';
+                value: number | Page;
+              } | null)
+            | ({
+                relationTo: 'posts';
+                value: number | Post;
+              } | null);
+          url?: string | null;
+          label?: string | null;
+        };
+        id?: string | null;
+      }[]
+    | null;
+  townsLabel?: string | null;
+  groups?:
+    | {
+        region: string;
+        towns?: {
+          root: {
+            type: string;
+            children: {
+              type: any;
+              version: number;
+              [k: string]: unknown;
+            }[];
+            direction: ('ltr' | 'rtl') | null;
+            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            indent: number;
+            version: number;
+          };
+          [k: string]: unknown;
+        } | null;
+        id?: string | null;
+      }[]
+    | null;
+  id?: string | null;
+  blockName?: string | null;
+  blockType: 'svcAreas';
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -1551,6 +2644,19 @@ export interface PagesSelect<T extends boolean = true> {
         map?: T | MapBlockSelect<T>;
         latestPosts?: T | LatestPostsBlockSelect<T>;
         postGrid?: T | PostGridBlockSelect<T>;
+        svcHero?: T | SvcHeroBlockSelect<T>;
+        svcTrust?: T | SvcTrustBlockSelect<T>;
+        svcReviews?: T | SvcReviewsBlockSelect<T>;
+        svcGrid?: T | SvcGridBlockSelect<T>;
+        svcPanels?: T | SvcPanelsBlockSelect<T>;
+        svcRows?: T | SvcRowsBlockSelect<T>;
+        svcIconCards?: T | SvcIconCardsBlockSelect<T>;
+        svcProcess?: T | SvcProcessBlockSelect<T>;
+        svcCta?: T | SvcCtaBlockSelect<T>;
+        svcFaq?: T | SvcFaqBlockSelect<T>;
+        svcForm?: T | SvcFormBlockSelect<T>;
+        svcCards?: T | SvcCardsBlockSelect<T>;
+        svcAreas?: T | SvcAreasBlockSelect<T>;
       };
   slug?: T;
   path?: T;
@@ -2037,7 +3143,471 @@ export interface LatestPostsBlockSelect<T extends boolean = true> {
  */
 export interface PostGridBlockSelect<T extends boolean = true> {
   heading?: T;
+  intro?: T;
+  parentCrumb?:
+    | T
+    | {
+        type?: T;
+        newTab?: T;
+        reference?: T;
+        url?: T;
+        label?: T;
+      };
   perPage?: T;
+  id?: T;
+  blockName?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcHeroBlock_select".
+ */
+export interface SvcHeroBlockSelect<T extends boolean = true> {
+  heading?: T;
+  content?: T;
+  links?:
+    | T
+    | {
+        link?:
+          | T
+          | {
+              type?: T;
+              newTab?: T;
+              reference?: T;
+              url?: T;
+              label?: T;
+              appearance?: T;
+            };
+        id?: T;
+      };
+  photo?: T;
+  showBreadcrumbs?: T;
+  dark?: T;
+  ratingText?: T;
+  proofLogos?: T;
+  id?: T;
+  blockName?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcTrustBlock_select".
+ */
+export interface SvcTrustBlockSelect<T extends boolean = true> {
+  items?:
+    | T
+    | {
+        icon?: T;
+        logo?: T;
+        title?: T;
+        text?: T;
+        id?: T;
+      };
+  id?: T;
+  blockName?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcReviewsBlock_select".
+ */
+export interface SvcReviewsBlockSelect<T extends boolean = true> {
+  heading?: T;
+  kicker?: T;
+  score?: T;
+  scoreLabel?: T;
+  reviewsLink?:
+    | T
+    | {
+        type?: T;
+        newTab?: T;
+        reference?: T;
+        url?: T;
+        label?: T;
+      };
+  testimonials?: T;
+  id?: T;
+  blockName?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcGridBlock_select".
+ */
+export interface SvcGridBlockSelect<T extends boolean = true> {
+  heading?: T;
+  anchor?: T;
+  intro?: T;
+  grey?: T;
+  items?:
+    | T
+    | {
+        icon?: T;
+        title?: T;
+        text?: T;
+        link?:
+          | T
+          | {
+              type?: T;
+              newTab?: T;
+              reference?: T;
+              url?: T;
+              label?: T;
+            };
+        variant?: T;
+        id?: T;
+      };
+  sectorHeading?: T;
+  sectors?:
+    | T
+    | {
+        icon?: T;
+        link?:
+          | T
+          | {
+              type?: T;
+              newTab?: T;
+              reference?: T;
+              url?: T;
+              label?: T;
+            };
+        id?: T;
+      };
+  id?: T;
+  blockName?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcPanelsBlock_select".
+ */
+export interface SvcPanelsBlockSelect<T extends boolean = true> {
+  heading?: T;
+  anchor?: T;
+  intro?: T;
+  grey?: T;
+  panels?:
+    | T
+    | {
+        icon?: T;
+        title?: T;
+        content?: T;
+        links?:
+          | T
+          | {
+              link?:
+                | T
+                | {
+                    type?: T;
+                    newTab?: T;
+                    reference?: T;
+                    url?: T;
+                    label?: T;
+                    appearance?: T;
+                  };
+              id?: T;
+            };
+        id?: T;
+      };
+  after?: T;
+  id?: T;
+  blockName?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcRowsBlock_select".
+ */
+export interface SvcRowsBlockSelect<T extends boolean = true> {
+  heading?: T;
+  anchor?: T;
+  intro?: T;
+  grey?: T;
+  rows?:
+    | T
+    | {
+        kicker?: T;
+        heading?: T;
+        headingLevel?: T;
+        content?: T;
+        accordion?:
+          | T
+          | {
+              title?: T;
+              content?: T;
+              id?: T;
+            };
+        more?: T;
+        moreLabel?: T;
+        dropTitle?: T;
+        dropList?: T;
+        dropOpen?: T;
+        after?: T;
+        links?:
+          | T
+          | {
+              link?:
+                | T
+                | {
+                    type?: T;
+                    newTab?: T;
+                    reference?: T;
+                    url?: T;
+                    label?: T;
+                    appearance?: T;
+                  };
+              id?: T;
+            };
+        image?: T;
+        linkCards?:
+          | T
+          | {
+              icon?: T;
+              link?:
+                | T
+                | {
+                    type?: T;
+                    newTab?: T;
+                    reference?: T;
+                    url?: T;
+                    label?: T;
+                  };
+              id?: T;
+            };
+        flip?: T;
+        anchor?: T;
+        id?: T;
+      };
+  id?: T;
+  blockName?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcIconCardsBlock_select".
+ */
+export interface SvcIconCardsBlockSelect<T extends boolean = true> {
+  heading?: T;
+  anchor?: T;
+  intro?: T;
+  grey?: T;
+  perView?: T;
+  layout?: T;
+  numbered?: T;
+  image?: T;
+  cards?:
+    | T
+    | {
+        icon?: T;
+        image?: T;
+        title?: T;
+        content?: T;
+        moreTitle?: T;
+        more?: T;
+        id?: T;
+      };
+  after?: T;
+  links?:
+    | T
+    | {
+        link?:
+          | T
+          | {
+              type?: T;
+              newTab?: T;
+              reference?: T;
+              url?: T;
+              label?: T;
+              appearance?: T;
+            };
+        id?: T;
+      };
+  stripIcon?: T;
+  stripTitle?: T;
+  stripText?: T;
+  stripLinks?:
+    | T
+    | {
+        link?:
+          | T
+          | {
+              type?: T;
+              newTab?: T;
+              reference?: T;
+              url?: T;
+              label?: T;
+              appearance?: T;
+            };
+        id?: T;
+      };
+  accredHeading?: T;
+  logos?: T;
+  id?: T;
+  blockName?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcProcessBlock_select".
+ */
+export interface SvcProcessBlockSelect<T extends boolean = true> {
+  hideStepLabel?: T;
+  heading?: T;
+  anchor?: T;
+  intro?: T;
+  grey?: T;
+  steps?:
+    | T
+    | {
+        title?: T;
+        lead?: T;
+        content?: T;
+        image?: T;
+        id?: T;
+      };
+  id?: T;
+  blockName?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcCtaBlock_select".
+ */
+export interface SvcCtaBlockSelect<T extends boolean = true> {
+  heading?: T;
+  icon?: T;
+  content?: T;
+  links?:
+    | T
+    | {
+        link?:
+          | T
+          | {
+              type?: T;
+              newTab?: T;
+              reference?: T;
+              url?: T;
+              label?: T;
+              appearance?: T;
+            };
+        id?: T;
+      };
+  grey?: T;
+  dark?: T;
+  id?: T;
+  blockName?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcFaqBlock_select".
+ */
+export interface SvcFaqBlockSelect<T extends boolean = true> {
+  heading?: T;
+  anchor?: T;
+  intro?: T;
+  grey?: T;
+  items?:
+    | T
+    | {
+        question?: T;
+        answer?: T;
+        id?: T;
+      };
+  after?: T;
+  id?: T;
+  blockName?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcFormBlock_select".
+ */
+export interface SvcFormBlockSelect<T extends boolean = true> {
+  heading?: T;
+  content?: T;
+  phoneLink?:
+    | T
+    | {
+        type?: T;
+        newTab?: T;
+        reference?: T;
+        url?: T;
+        label?: T;
+      };
+  form?: T;
+  anchor?: T;
+  service?: T;
+  submitLabel?: T;
+  id?: T;
+  blockName?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcCardsBlock_select".
+ */
+export interface SvcCardsBlockSelect<T extends boolean = true> {
+  heading?: T;
+  anchor?: T;
+  intro?: T;
+  grey?: T;
+  columns?: T;
+  cards?:
+    | T
+    | {
+        image?: T;
+        icon?: T;
+        title?: T;
+        text?: T;
+        link?:
+          | T
+          | {
+              type?: T;
+              newTab?: T;
+              reference?: T;
+              url?: T;
+              label?: T;
+            };
+        id?: T;
+      };
+  links?:
+    | T
+    | {
+        link?:
+          | T
+          | {
+              type?: T;
+              newTab?: T;
+              reference?: T;
+              url?: T;
+              label?: T;
+              appearance?: T;
+            };
+        id?: T;
+      };
+  id?: T;
+  blockName?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "SvcAreasBlock_select".
+ */
+export interface SvcAreasBlockSelect<T extends boolean = true> {
+  heading?: T;
+  anchor?: T;
+  intro?: T;
+  grey?: T;
+  regions?:
+    | T
+    | {
+        link?:
+          | T
+          | {
+              type?: T;
+              newTab?: T;
+              reference?: T;
+              url?: T;
+              label?: T;
+            };
+        id?: T;
+      };
+  townsLabel?: T;
+  groups?:
+    | T
+    | {
+        region?: T;
+        towns?: T;
+        id?: T;
+      };
   id?: T;
   blockName?: T;
 }
@@ -2072,10 +3642,33 @@ export interface PostsSelect<T extends boolean = true> {
         map?: T | MapBlockSelect<T>;
         latestPosts?: T | LatestPostsBlockSelect<T>;
         postGrid?: T | PostGridBlockSelect<T>;
+        svcHero?: T | SvcHeroBlockSelect<T>;
+        svcTrust?: T | SvcTrustBlockSelect<T>;
+        svcReviews?: T | SvcReviewsBlockSelect<T>;
+        svcGrid?: T | SvcGridBlockSelect<T>;
+        svcPanels?: T | SvcPanelsBlockSelect<T>;
+        svcRows?: T | SvcRowsBlockSelect<T>;
+        svcIconCards?: T | SvcIconCardsBlockSelect<T>;
+        svcProcess?: T | SvcProcessBlockSelect<T>;
+        svcCta?: T | SvcCtaBlockSelect<T>;
+        svcFaq?: T | SvcFaqBlockSelect<T>;
+        svcForm?: T | SvcFormBlockSelect<T>;
+        svcCards?: T | SvcCardsBlockSelect<T>;
+        svcAreas?: T | SvcAreasBlockSelect<T>;
       };
   featuredImage?: T;
   excerpt?: T;
   readingTime?: T;
+  relatedHeading?: T;
+  relatedPosts?: T;
+  cta?:
+    | T
+    | {
+        heading?: T;
+        text?: T;
+        buttonLabel?: T;
+        service?: T;
+      };
   slug?: T;
   publishedAt?: T;
   categories?: T;

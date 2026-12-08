@@ -64,6 +64,25 @@ export const Posts: CollectionConfig = {
             },
           ],
         },
+        {
+          label: 'Related & call to action',
+          fields: [
+            { name: 'relatedHeading', type: 'text', admin: { description: 'e.g. "Related Legionella guides". The section is hidden when no posts are picked.' } },
+            { name: 'relatedPosts', type: 'relationship', relationTo: 'posts', hasMany: true, maxRows: 3 },
+            {
+              name: 'cta',
+              type: 'group',
+              label: 'Call to action (sidebar and booking form)',
+              admin: { description: 'Leave empty to use the general "Speak to a specialist today" wording.' },
+              fields: [
+                { name: 'heading', type: 'text' },
+                { name: 'text', type: 'textarea' },
+                { name: 'buttonLabel', type: 'text' },
+                { name: 'service', type: 'text', admin: { description: 'Sent with each enquiry, e.g. "Legionella testing".' } },
+              ],
+            },
+          ],
+        },
       ],
     },
     slugField(),

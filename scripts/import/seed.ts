@@ -360,8 +360,11 @@ async function seedForms() {
     if (!want('forms')) {
       // Only look the form up so page blocks can point at it; leave admin edits alone.
       const { docs } = await payload.find({ collection: 'forms', where: { title: { equals: f.title } }, limit: 1, depth: 0 })
-      if (docs[0]) formIds[key] = docs[0].id as number
-      continue
+      if (docs[0]) {
+        formIds[key] = docs[0].id as number
+        continue
+      }
+      // A form added to content.json since the last full import: create it.
     }
     const redirect = FORM_REDIRECTS[key]
     const doc = await upsert(
@@ -542,13 +545,40 @@ async function main() {
           layout: await resolve(post.layout),
           categories: post.categories.map((c: { slug: string }) => catIds[c.slug]).filter(Boolean),
           meta: await metaOf(post.meta),
-          _status: 'published',
+          relatedHeading: post.relatedHeading || null,
+          cta: post.cta || {},
+          _status: post._status || 'published',
         },
         true,
       )
       log('post', post.slug)
     } catch (e) {
       log('  ! post failed', post.slug, (e as Error).message)
+    }
+  }
+  // Related posts point at other posts, so they are set once every post exists.
+  for (const post of want('posts') ? data.posts : []) {
+    const related = (post.relatedPosts || []) as { $post: string }[]
+    const { docs } = await payload.find({ collection: 'posts', where: { slug: { equals: post.slug } }, limit: 1, depth: 0, draft: true })
+    if (!docs[0]) continue
+    const ids: number[] = []
+    for (const r of related) {
+      const hit = await payload.find({ collection: 'posts', where: { slug: { equals: r.$post } }, limit: 1, depth: 0 })
+      if (hit.docs[0]) ids.push(hit.docs[0].id as number)
+      else log('  ! related post missing', r.$post)
+    }
+    const current = ((docs[0].relatedPosts || []) as (number | { id: number })[]).map((x) => (typeof x === 'object' ? x.id : x))
+    if (JSON.stringify(current) === JSON.stringify(ids)) continue
+    await payload.update({ collection: 'posts', id: docs[0].id, data: { relatedPosts: ids } as never, context: { ...ctx } })
+    log('related', post.slug, ids.length)
+  }
+  if (want('posts')) {
+    // The blog templates call the index "Help and Guidance". Only replace the old default, never an admin's own wording.
+    const settings = await payload.findGlobal({ slug: 'settings', depth: 0 })
+    const blog = (settings as { blog?: Record<string, unknown> }).blog || {}
+    if (!blog.breadcrumbLabel || blog.breadcrumbLabel === 'Help & Advice') {
+      await payload.updateGlobal({ slug: 'settings', data: { blog: { ...blog, breadcrumbLabel: 'Help and Guidance' } } as never, context: { ...ctx } })
+      log('settings', 'blog label')
     }
   }
 

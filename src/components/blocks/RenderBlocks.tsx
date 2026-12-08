@@ -1,4 +1,4 @@
-import { Areas, FormBlock, LatestPosts, PostGrid, Reviews } from './Dynamic'
+import { Areas, FormBlock, LatestPosts, Reviews } from './Dynamic'
 import { HomeHero, PageHero } from './Heroes'
 import {
   Columns,
@@ -17,6 +17,22 @@ import {
   TextImage,
   Usps,
 } from './Sections'
+import {
+  SvcAreas,
+  SvcCards,
+  SvcCta,
+  SvcFaq,
+  SvcForm,
+  SvcGrid,
+  SvcHero,
+  SvcIconCards,
+  SvcPanels,
+  SvcProcess,
+  SvcReviews,
+  SvcRows,
+  SvcTrust,
+} from './service/Service'
+import { SvBlogIndex } from './service/Blog'
 import type { Crumb, LayoutBlock } from './types'
 
 type Ctx = { crumbs?: Crumb[]; page?: number; excludePostId?: number }
@@ -66,7 +82,33 @@ function Block({ block, ctx }: { block: LayoutBlock; ctx: Ctx }) {
     case 'latestPosts':
       return <LatestPosts block={block} excludeId={ctx.excludePostId} />
     case 'postGrid':
-      return <PostGrid block={block} page={ctx.page} />
+      return <SvBlogIndex block={block} page={ctx.page} crumbs={ctx.crumbs} />
+    case 'svcHero':
+      return <SvcHero block={block} crumbs={ctx.crumbs} />
+    case 'svcTrust':
+      return <SvcTrust block={block} />
+    case 'svcReviews':
+      return <SvcReviews block={block} />
+    case 'svcGrid':
+      return <SvcGrid block={block} />
+    case 'svcPanels':
+      return <SvcPanels block={block} />
+    case 'svcRows':
+      return <SvcRows block={block} />
+    case 'svcIconCards':
+      return <SvcIconCards block={block} />
+    case 'svcProcess':
+      return <SvcProcess block={block} />
+    case 'svcCta':
+      return <SvcCta block={block} />
+    case 'svcFaq':
+      return <SvcFaq block={block} />
+    case 'svcForm':
+      return <SvcForm block={block} />
+    case 'svcCards':
+      return <SvcCards block={block} />
+    case 'svcAreas':
+      return <SvcAreas block={block} />
     default:
       return null
   }
